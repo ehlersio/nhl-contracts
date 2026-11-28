@@ -542,6 +542,7 @@
 {"full_name": "Simon Benoit", "kind": "roster", "player_id": 8481122, "team": "PHI", "updated_at": "2026-11-28"}
 {"full_name": "Cole Reinhardt", "kind": "roster", "player_id": 8481133, "team": "VAN", "updated_at": "2026-11-28"}
 {"full_name": "Jake Christiansen", "kind": "roster", "player_id": 8481161, "team": "CBJ", "updated_at": "2026-11-28"}
+{"full_name": "Chase Wouters", "kind": "roster", "player_id": 8481163, "team": "VAN", "updated_at": "2026-11-28"}
 {"full_name": "Brayden Pachal", "kind": "roster", "player_id": 8481167, "team": "CGY", "updated_at": "2026-11-28"}
 {"full_name": "Logan O'Connor", "kind": "roster", "player_id": 8481186, "team": "COL", "updated_at": "2026-11-28"}
 {"full_name": "Jonathan Aspirot", "kind": "roster", "player_id": 8481219, "team": "BOS", "updated_at": "2026-11-28"}
@@ -925,7 +926,7 @@
 {"full_name": "Isaac Poulter", "kind": "prospect", "player_id": 8483659, "team": "WPG", "updated_at": "2026-11-28"}
 {"full_name": "Mattias Havelid", "kind": "prospect", "player_id": 8483666, "team": "SJS", "updated_at": "2026-11-28"}
 {"full_name": "Dmitri Buchelnikov", "kind": "prospect", "player_id": 8483667, "team": "STL", "updated_at": "2026-11-28"}
-{"full_name": "Nikke Kokko", "kind": "prospect", "player_id": 8483668, "team": "SEA", "updated_at": "2026-11-28"}
+{"full_name": "Nikke Kokko", "kind": "roster", "player_id": 8483668, "team": "SEA", "updated_at": "2026-11-28"}
 {"full_name": "Adam Sykora", "kind": "roster", "player_id": 8483669, "team": "NYR", "updated_at": "2026-11-28"}
 {"full_name": "Filip Nordberg", "kind": "prospect", "player_id": 8483670, "team": "OTT", "updated_at": "2026-11-28"}
 {"full_name": "Garrett Brown", "kind": "prospect", "player_id": 8483672, "team": "WPG", "updated_at": "2026-11-28"}
