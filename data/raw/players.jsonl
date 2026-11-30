@@ -66,7 +66,7 @@
 {"full_name": "Jason Zucker", "kind": "roster", "player_id": 8475722, "team": "BUF", "updated_at": "2026-11-30"}
 {"full_name": "Tyler Toffoli", "kind": "roster", "player_id": 8475726, "team": "SJS", "updated_at": "2026-11-30"}
 {"full_name": "Charlie Coyle", "kind": "roster", "player_id": 8475745, "team": "CBJ", "updated_at": "2026-11-30"}
-{"full_name": "Tyler Pitlick", "kind": "roster", "player_id": 8475752, "team": "MIN", "updated_at": "2026-11-20"}
+{"full_name": "Tyler Pitlick", "kind": "roster", "player_id": 8475752, "team": "MIN", "updated_at": "2026-11-30"}
 {"full_name": "Justin Faulk", "kind": "roster", "player_id": 8475753, "team": "DET", "updated_at": "2026-11-30"}
 {"full_name": "Brock Nelson", "kind": "roster", "player_id": 8475754, "team": "COL", "updated_at": "2026-11-30"}
 {"full_name": "Cam Fowler", "kind": "roster", "player_id": 8475764, "team": "STL", "updated_at": "2026-11-30"}
@@ -693,7 +693,7 @@
 {"full_name": "Maksim Berezkin", "kind": "prospect", "player_id": 8482202, "team": "EDM", "updated_at": "2026-11-30"}
 {"full_name": "Will Cranley", "kind": "prospect", "player_id": 8482205, "team": "STL", "updated_at": "2026-11-30"}
 {"full_name": "Ethan Cardwell", "kind": "prospect", "player_id": 8482206, "team": "SJS", "updated_at": "2026-11-30"}
-{"full_name": "Riley Duran", "kind": "prospect", "player_id": 8482213, "team": "BOS", "updated_at": "2026-11-30"}
+{"full_name": "Riley Duran", "kind": "roster", "player_id": 8482213, "team": "BOS", "updated_at": "2026-11-30"}
 {"full_name": "Artem Shlaine", "kind": "prospect", "player_id": 8482214, "team": "DAL", "updated_at": "2026-11-30"}
 {"full_name": "Matteo Costantini", "kind": "prospect", "player_id": 8482219, "team": "BUF", "updated_at": "2026-11-30"}
 {"full_name": "Devon Levi", "kind": "roster", "player_id": 8482221, "team": "EDM", "updated_at": "2026-11-30"}
@@ -872,6 +872,7 @@
 {"full_name": "Marco Kasper", "kind": "roster", "player_id": 8483464, "team": "DET", "updated_at": "2026-11-30"}
 {"full_name": "Joakim Kemell", "kind": "prospect", "player_id": 8483465, "team": "NSH", "updated_at": "2026-11-30"}
 {"full_name": "Kevin Korchinski", "kind": "roster", "player_id": 8483466, "team": "CHI", "updated_at": "2026-11-30"}
+{"full_name": "Kirill Kudryavtsev", "kind": "roster", "player_id": 8483467, "team": "VAN", "updated_at": "2026-11-30"}
 {"full_name": "Jiri Kulich", "kind": "roster", "player_id": 8483468, "team": "BUF", "updated_at": "2026-11-30"}
 {"full_name": "Brad Lambert", "kind": "prospect", "player_id": 8483471, "team": "WPG", "updated_at": "2026-11-30"}
 {"full_name": "Maveric Lamoureux", "kind": "roster", "player_id": 8483472, "team": "UTA", "updated_at": "2026-11-30"}
