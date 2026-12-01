@@ -13288,7 +13288,7 @@
 {"birth_date": "1991-11-01", "full_name": "Tyler Pitlick", "key": "8475752|2022-23|STL", "player_id": 8475752, "position": "C", "season": "2022-23", "team": "STL", "updated_at": "2026-11-16"}
 {"birth_date": "1991-11-01", "full_name": "Tyler Pitlick", "key": "8475752|2023-24|NYR", "player_id": 8475752, "position": "C", "season": "2023-24", "team": "NYR", "updated_at": "2026-11-16"}
 {"birth_date": "1991-11-01", "full_name": "Tyler Pitlick", "key": "8475752|2025-26|MIN", "player_id": 8475752, "position": "C", "season": "2025-26", "team": "MIN", "updated_at": "2026-11-16"}
-{"birth_date": "1991-11-01", "full_name": "Tyler Pitlick", "key": "8475752|2026-27|MIN", "player_id": 8475752, "position": "C", "season": "2026-27", "team": "MIN", "updated_at": "2026-12-01"}
+{"birth_date": null, "full_name": "Tyler Pitlick", "key": "8475752|2026-27|MIN", "player_id": 8475752, "position": "C", "season": "2026-27", "team": "MIN", "updated_at": "2026-12-01"}
 {"birth_date": "1992-03-20", "full_name": "Justin Faulk", "key": "8475753|2011-12|CAR", "player_id": 8475753, "position": "D", "season": "2011-12", "team": "CAR", "updated_at": "2026-11-16"}
 {"birth_date": "1992-03-20", "full_name": "Justin Faulk", "key": "8475753|2012-13|CAR", "player_id": 8475753, "position": "D", "season": "2012-13", "team": "CAR", "updated_at": "2026-11-16"}
 {"birth_date": "1992-03-20", "full_name": "Justin Faulk", "key": "8475753|2013-14|CAR", "player_id": 8475753, "position": "D", "season": "2013-14", "team": "CAR", "updated_at": "2026-11-16"}
@@ -16723,7 +16723,7 @@
 {"birth_date": "1995-08-03", "full_name": "Shea Theodore", "key": "8477447|2023-24|VGK", "player_id": 8477447, "position": "D", "season": "2023-24", "team": "VGK", "updated_at": "2026-11-16"}
 {"birth_date": "1995-08-03", "full_name": "Shea Theodore", "key": "8477447|2024-25|VGK", "player_id": 8477447, "position": "D", "season": "2024-25", "team": "VGK", "updated_at": "2026-11-16"}
 {"birth_date": "1995-08-03", "full_name": "Shea Theodore", "key": "8477447|2025-26|VGK", "player_id": 8477447, "position": "D", "season": "2025-26", "team": "VGK", "updated_at": "2026-11-16"}
-{"birth_date": null, "full_name": "Shea Theodore", "key": "8477447|2026-27|VGK", "player_id": 8477447, "position": "D", "season": "2026-27", "team": "VGK", "updated_at": "2026-12-01"}
+{"birth_date": "1995-08-03", "full_name": "Shea Theodore", "key": "8477447|2026-27|VGK", "player_id": 8477447, "position": "D", "season": "2026-27", "team": "VGK", "updated_at": "2026-12-01"}
 {"birth_date": "1994-11-30", "full_name": "Marko Dano", "key": "8477448|2014-15|CBJ", "player_id": 8477448, "position": "C", "season": "2014-15", "team": "CBJ", "updated_at": "2026-11-16"}
 {"birth_date": "1994-11-30", "full_name": "Marko Dano", "key": "8477448|2015-16|CHI", "player_id": 8477448, "position": "C", "season": "2015-16", "team": "CHI", "updated_at": "2026-11-16"}
 {"birth_date": "1994-11-30", "full_name": "Marko Dano", "key": "8477448|2015-16|WPG", "player_id": 8477448, "position": "C", "season": "2015-16", "team": "WPG", "updated_at": "2026-11-16"}
@@ -18716,7 +18716,7 @@
 {"birth_date": "1997-06-08", "full_name": "Anthony Beauvillier", "key": "8478463|2024-25|PIT", "player_id": 8478463, "position": "R", "season": "2024-25", "team": "PIT", "updated_at": "2026-11-16"}
 {"birth_date": "1997-06-08", "full_name": "Anthony Beauvillier", "key": "8478463|2024-25|WSH", "player_id": 8478463, "position": "R", "season": "2024-25", "team": "WSH", "updated_at": "2026-11-16"}
 {"birth_date": "1997-06-08", "full_name": "Anthony Beauvillier", "key": "8478463|2025-26|WSH", "player_id": 8478463, "position": "R", "season": "2025-26", "team": "WSH", "updated_at": "2026-11-16"}
-{"birth_date": "1997-06-08", "full_name": "Anthony Beauvillier", "key": "8478463|2026-27|WSH", "player_id": 8478463, "position": "R", "season": "2026-27", "team": "WSH", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Anthony Beauvillier", "key": "8478463|2026-27|WSH", "player_id": 8478463, "position": "R", "season": "2026-27", "team": "WSH", "updated_at": "2026-12-01"}
 {"birth_date": "1997-07-21", "full_name": "Guillaume Brisebois", "key": "8478465|2018-19|VAN", "player_id": 8478465, "position": "D", "season": "2018-19", "team": "VAN", "updated_at": "2026-11-16"}
 {"birth_date": "1997-07-21", "full_name": "Guillaume Brisebois", "key": "8478465|2020-21|VAN", "player_id": 8478465, "position": "D", "season": "2020-21", "team": "VAN", "updated_at": "2026-11-16"}
 {"birth_date": "1997-07-21", "full_name": "Guillaume Brisebois", "key": "8478465|2021-22|VAN", "player_id": 8478465, "position": "D", "season": "2021-22", "team": "VAN", "updated_at": "2026-11-16"}
@@ -18910,7 +18910,7 @@
 {"birth_date": "1997-05-21", "full_name": "John Marino", "key": "8478507|2023-24|NJD", "player_id": 8478507, "position": "D", "season": "2023-24", "team": "NJD", "updated_at": "2026-11-16"}
 {"birth_date": "1997-05-21", "full_name": "John Marino", "key": "8478507|2024-25|UTA", "player_id": 8478507, "position": "D", "season": "2024-25", "team": "UTA", "updated_at": "2026-11-16"}
 {"birth_date": "1997-05-21", "full_name": "John Marino", "key": "8478507|2025-26|UTA", "player_id": 8478507, "position": "D", "season": "2025-26", "team": "UTA", "updated_at": "2026-11-16"}
-{"birth_date": "1997-05-21", "full_name": "John Marino", "key": "8478507|2026-27|UTA", "player_id": 8478507, "position": "D", "season": "2026-27", "team": "UTA", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "John Marino", "key": "8478507|2026-27|UTA", "player_id": 8478507, "position": "D", "season": "2026-27", "team": "UTA", "updated_at": "2026-12-01"}
 {"birth_date": "1997-01-13", "full_name": "Yakov Trenin", "key": "8478508|2019-20|NSH", "player_id": 8478508, "position": "C", "season": "2019-20", "team": "NSH", "updated_at": "2026-11-16"}
 {"birth_date": "1997-01-13", "full_name": "Yakov Trenin", "key": "8478508|2020-21|NSH", "player_id": 8478508, "position": "C", "season": "2020-21", "team": "NSH", "updated_at": "2026-11-16"}
 {"birth_date": "1997-01-13", "full_name": "Yakov Trenin", "key": "8478508|2021-22|NSH", "player_id": 8478508, "position": "C", "season": "2021-22", "team": "NSH", "updated_at": "2026-11-16"}
@@ -20572,7 +20572,7 @@
 {"birth_date": "1999-05-05", "full_name": "Josh Norris", "key": "8480064|2024-25|BUF", "player_id": 8480064, "position": "C", "season": "2024-25", "team": "BUF", "updated_at": "2026-11-16"}
 {"birth_date": "1999-05-05", "full_name": "Josh Norris", "key": "8480064|2024-25|OTT", "player_id": 8480064, "position": "C", "season": "2024-25", "team": "OTT", "updated_at": "2026-11-16"}
 {"birth_date": "1999-05-05", "full_name": "Josh Norris", "key": "8480064|2025-26|BUF", "player_id": 8480064, "position": "C", "season": "2025-26", "team": "BUF", "updated_at": "2026-11-16"}
-{"birth_date": "1999-05-05", "full_name": "Josh Norris", "key": "8480064|2026-27|BUF", "player_id": 8480064, "position": "C", "season": "2026-27", "team": "BUF", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Josh Norris", "key": "8480064|2026-27|BUF", "player_id": 8480064, "position": "C", "season": "2026-27", "team": "BUF", "updated_at": "2026-12-01"}
 {"birth_date": "1999-01-03", "full_name": "Ryan Poehling", "key": "8480068|2018-19|MTL", "player_id": 8480068, "position": "C", "season": "2018-19", "team": "MTL", "updated_at": "2026-11-16"}
 {"birth_date": "1999-01-03", "full_name": "Ryan Poehling", "key": "8480068|2019-20|MTL", "player_id": 8480068, "position": "C", "season": "2019-20", "team": "MTL", "updated_at": "2026-11-16"}
 {"birth_date": "1999-01-03", "full_name": "Ryan Poehling", "key": "8480068|2021-22|MTL", "player_id": 8480068, "position": "C", "season": "2021-22", "team": "MTL", "updated_at": "2026-11-16"}
@@ -21505,7 +21505,7 @@
 {"birth_date": "1998-06-06", "full_name": "Yegor Sharangovich", "key": "8481068|2023-24|CGY", "player_id": 8481068, "position": "C", "season": "2023-24", "team": "CGY", "updated_at": "2026-11-16"}
 {"birth_date": "1998-06-06", "full_name": "Yegor Sharangovich", "key": "8481068|2024-25|CGY", "player_id": 8481068, "position": "C", "season": "2024-25", "team": "CGY", "updated_at": "2026-11-16"}
 {"birth_date": "1998-06-06", "full_name": "Yegor Sharangovich", "key": "8481068|2025-26|CGY", "player_id": 8481068, "position": "C", "season": "2025-26", "team": "CGY", "updated_at": "2026-11-16"}
-{"birth_date": "1998-06-06", "full_name": "Yegor Sharangovich", "key": "8481068|2026-27|CGY", "player_id": 8481068, "position": "C", "season": "2026-27", "team": "CGY", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Yegor Sharangovich", "key": "8481068|2026-27|CGY", "player_id": 8481068, "position": "C", "season": "2026-27", "team": "CGY", "updated_at": "2026-12-01"}
 {"birth_date": "1998-07-11", "full_name": "Hugh McGing", "key": "8481070|2022-23|STL", "player_id": 8481070, "position": "L", "season": "2022-23", "team": "STL", "updated_at": "2026-11-16"}
 {"birth_date": "1998-07-11", "full_name": "Hugh McGing", "key": "8481070|2023-24|STL", "player_id": 8481070, "position": "L", "season": "2023-24", "team": "STL", "updated_at": "2026-11-16"}
 {"birth_date": "1998-07-11", "full_name": "Hugh McGing", "key": "8481070|2025-26|STL", "player_id": 8481070, "position": "L", "season": "2025-26", "team": "STL", "updated_at": "2026-11-16"}
@@ -23228,7 +23228,7 @@
 {"birth_date": "2005-05-29", "full_name": "Otto Stenberg", "key": "8484230|2026-27|STL", "player_id": 8484230, "position": "C", "season": "2026-27", "team": "STL", "updated_at": "2026-11-16"}
 {"birth_date": "2004-11-16", "full_name": "Aydar Suniev", "key": "8484234|2024-25|CGY", "player_id": 8484234, "position": "L", "season": "2024-25", "team": "CGY", "updated_at": "2026-11-16"}
 {"birth_date": "2004-11-16", "full_name": "Aydar Suniev", "key": "8484234|2025-26|CGY", "player_id": 8484234, "position": "L", "season": "2025-26", "team": "CGY", "updated_at": "2026-11-16"}
-{"birth_date": null, "full_name": "Aydar Suniev", "key": "8484234|2026-27|CGY", "player_id": 8484234, "position": "L", "season": "2026-27", "team": "CGY", "updated_at": "2026-12-01"}
+{"birth_date": "2004-11-16", "full_name": "Aydar Suniev", "key": "8484234|2026-27|CGY", "player_id": 8484234, "position": "L", "season": "2026-27", "team": "CGY", "updated_at": "2026-12-01"}
 {"birth_date": "2005-02-09", "full_name": "Tom Willander", "key": "8484240|2025-26|VAN", "player_id": 8484240, "position": "D", "season": "2025-26", "team": "VAN", "updated_at": "2026-11-16"}
 {"birth_date": "2005-02-09", "full_name": "Tom Willander", "key": "8484240|2026-27|VAN", "player_id": 8484240, "position": "D", "season": "2026-27", "team": "VAN", "updated_at": "2026-11-16"}
 {"birth_date": "2005-02-06", "full_name": "Matthew Wood", "key": "8484241|2024-25|NSH", "player_id": 8484241, "position": "R", "season": "2024-25", "team": "NSH", "updated_at": "2026-11-16"}
@@ -23256,7 +23256,7 @@
 {"birth_date": "2001-06-09", "full_name": "Cole McWard", "key": "8484287|2022-23|VAN", "player_id": 8484287, "position": "D", "season": "2022-23", "team": "VAN", "updated_at": "2026-11-16"}
 {"birth_date": "2001-06-09", "full_name": "Cole McWard", "key": "8484287|2023-24|VAN", "player_id": 8484287, "position": "D", "season": "2023-24", "team": "VAN", "updated_at": "2026-11-16"}
 {"birth_date": "2001-06-09", "full_name": "Cole McWard", "key": "8484287|2025-26|NYI", "player_id": 8484287, "position": "D", "season": "2025-26", "team": "NYI", "updated_at": "2026-11-16"}
-{"birth_date": "2001-06-09", "full_name": "Cole McWard", "key": "8484287|2026-27|TOR", "player_id": 8484287, "position": "D", "season": "2026-27", "team": "TOR", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Cole McWard", "key": "8484287|2026-27|TOR", "player_id": 8484287, "position": "D", "season": "2026-27", "team": "TOR", "updated_at": "2026-12-01"}
 {"birth_date": "2000-03-04", "full_name": "Yaniv Perets", "key": "8484293|2023-24|CAR", "player_id": 8484293, "position": "G", "season": "2023-24", "team": "CAR", "updated_at": "2026-11-16"}
 {"birth_date": "2000-03-04", "full_name": "Yaniv Perets", "key": "8484293|2024-25|CAR", "player_id": 8484293, "position": "G", "season": "2024-25", "team": "CAR", "updated_at": "2026-11-16"}
 {"birth_date": "1996-08-01", "full_name": "Uvis Balinskis", "key": "8484304|2023-24|FLA", "player_id": 8484304, "position": "D", "season": "2023-24", "team": "FLA", "updated_at": "2026-11-16"}
