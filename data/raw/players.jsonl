@@ -855,7 +855,7 @@
 {"full_name": "Jorian Donovan", "kind": "prospect", "player_id": 8483435, "team": "OTT", "updated_at": "2026-12-01"}
 {"full_name": "Artem Duda", "kind": "roster", "player_id": 8483436, "team": "UTA", "updated_at": "2026-12-01"}
 {"full_name": "Josh Filmon", "kind": "prospect", "player_id": 8483439, "team": "NJD", "updated_at": "2026-12-01"}
-{"full_name": "Jagger Firkus", "kind": "prospect", "player_id": 8483442, "team": "SEA", "updated_at": "2026-12-01"}
+{"full_name": "Jagger Firkus", "kind": "roster", "player_id": 8483442, "team": "SEA", "updated_at": "2026-12-01"}
 {"full_name": "Michael Fisher", "kind": "prospect", "player_id": 8483443, "team": "SJS", "updated_at": "2026-12-01"}
 {"full_name": "Nathan Gaucher", "kind": "prospect", "player_id": 8483444, "team": "ANA", "updated_at": "2026-12-01"}
 {"full_name": "Cutter Gauthier", "kind": "roster", "player_id": 8483445, "team": "ANA", "updated_at": "2026-12-01"}
@@ -893,7 +893,7 @@
 {"full_name": "Frank Nazar", "kind": "roster", "player_id": 8483493, "team": "CHI", "updated_at": "2026-12-01"}
 {"full_name": "Ty Nelson", "kind": "prospect", "player_id": 8483494, "team": "SEA", "updated_at": "2026-12-01"}
 {"full_name": "Simon Nemec", "kind": "roster", "player_id": 8483495, "team": "CGY", "updated_at": "2026-12-01"}
-{"full_name": "Jani Nyman", "kind": "prospect", "player_id": 8483497, "team": "SEA", "updated_at": "2026-12-01"}
+{"full_name": "Jani Nyman", "kind": "roster", "player_id": 8483497, "team": "SEA", "updated_at": "2026-12-01"}
 {"full_name": "Liam Ohgren", "kind": "roster", "player_id": 8483499, "team": "VAN", "updated_at": "2026-12-01"}
 {"full_name": "Noah Ostlund", "kind": "roster", "player_id": 8483500, "team": "BUF", "updated_at": "2026-12-01"}
 {"full_name": "Alexander Perevalov", "kind": "prospect", "player_id": 8483501, "team": "CAR", "updated_at": "2026-12-01"}
