@@ -451,7 +451,7 @@
 {"full_name": "Nick DeSimone", "kind": "roster", "player_id": 8480084, "team": "UTA", "updated_at": "2026-12-02"}
 {"full_name": "Alex Iafallo", "kind": "roster", "player_id": 8480113, "team": "WPG", "updated_at": "2026-12-02"}
 {"full_name": "Neal Pionk", "kind": "roster", "player_id": 8480145, "team": "WPG", "updated_at": "2026-12-02"}
-{"full_name": "Calle Rosen", "kind": "roster", "player_id": 8480157, "team": "STL", "updated_at": "2026-12-02"}
+{"full_name": "Calle Rosen", "kind": "prospect", "player_id": 8480157, "team": "STL", "updated_at": "2026-12-02"}
 {"full_name": "Eetu Luostarinen", "kind": "roster", "player_id": 8480185, "team": "FLA", "updated_at": "2026-12-02"}
 {"full_name": "Fabian Zetterlund", "kind": "roster", "player_id": 8480188, "team": "OTT", "updated_at": "2026-12-02"}
 {"full_name": "Johnathan Kovacevic", "kind": "roster", "player_id": 8480192, "team": "NJD", "updated_at": "2026-12-02"}
@@ -831,7 +831,7 @@
 {"full_name": "Taylor Makar", "kind": "roster", "player_id": 8482953, "team": "COL", "updated_at": "2026-12-02"}
 {"full_name": "Arber Xhekaj", "kind": "roster", "player_id": 8482964, "team": "MTL", "updated_at": "2026-12-02"}
 {"full_name": "Jet Greaves", "kind": "roster", "player_id": 8482982, "team": "CBJ", "updated_at": "2026-12-02"}
-{"full_name": "Avery Hayes", "kind": "roster", "player_id": 8482993, "team": "PIT", "updated_at": "2026-12-02"}
+{"full_name": "Avery Hayes", "kind": "prospect", "player_id": 8482993, "team": "PIT", "updated_at": "2026-12-02"}
 {"full_name": "Brett Hyland", "kind": "prospect", "player_id": 8483007, "team": "WSH", "updated_at": "2026-12-02"}
 {"full_name": "Jon-Randall Avon", "kind": "prospect", "player_id": 8483010, "team": "SEA", "updated_at": "2026-12-02"}
 {"full_name": "Logan Morrison", "kind": "prospect", "player_id": 8483012, "team": "SEA", "updated_at": "2026-12-02"}
