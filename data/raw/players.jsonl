@@ -612,6 +612,7 @@
 {"full_name": "Dmitri Voronkov", "kind": "roster", "player_id": 8481716, "team": "CBJ", "updated_at": "2026-12-02"}
 {"full_name": "Semyon Chystyakov", "kind": "prospect", "player_id": 8481718, "team": "NSH", "updated_at": "2026-12-02"}
 {"full_name": "Max Crozier", "kind": "roster", "player_id": 8481719, "team": "TBL", "updated_at": "2026-12-02"}
+{"full_name": "Nick Abruzzese", "kind": "roster", "player_id": 8481720, "team": "TBL", "updated_at": "2026-12-02"}
 {"full_name": "Arseny Gritsyuk", "kind": "roster", "player_id": 8481721, "team": "NJD", "updated_at": "2026-12-02"}
 {"full_name": "Elmer Soderblom", "kind": "roster", "player_id": 8481725, "team": "PIT", "updated_at": "2026-12-02"}
 {"full_name": "Adam Edstrom", "kind": "roster", "player_id": 8481726, "team": "NSH", "updated_at": "2026-12-02"}
@@ -993,7 +994,7 @@
 {"full_name": "Michael Callow", "kind": "prospect", "player_id": 8483770, "team": "ANA", "updated_at": "2026-12-02"}
 {"full_name": "Sandis Vilmanis", "kind": "roster", "player_id": 8483771, "team": "FLA", "updated_at": "2026-12-02"}
 {"full_name": "Vladimir Grudinin", "kind": "prospect", "player_id": 8483773, "team": "CAR", "updated_at": "2026-12-02"}
-{"full_name": "Cole Knuble", "kind": "roster", "player_id": 8483787, "team": "PHI", "updated_at": "2026-12-02"}
+{"full_name": "Cole Knuble", "kind": "prospect", "player_id": 8483787, "team": "PHI", "updated_at": "2026-12-02"}
 {"full_name": "Andrei Kuzmenko", "kind": "prospect", "player_id": 8483808, "team": "PIT", "updated_at": "2026-12-02"}
 {"full_name": "Joe Fleming", "kind": "prospect", "player_id": 8483829, "team": "VGK", "updated_at": "2026-12-02"}
 {"full_name": "Atley Calvert", "kind": "roster", "player_id": 8483833, "team": "PIT", "updated_at": "2026-12-02"}
@@ -1034,7 +1035,7 @@
 {"full_name": "Ethan Gauthier", "kind": "prospect", "player_id": 8484173, "team": "TBL", "updated_at": "2026-12-02"}
 {"full_name": "Andrew Gibson", "kind": "prospect", "player_id": 8484174, "team": "NSH", "updated_at": "2026-12-02"}
 {"full_name": "Kasper Halttunen", "kind": "prospect", "player_id": 8484176, "team": "OTT", "updated_at": "2026-12-02"}
-{"full_name": "Lenni Hameenaho", "kind": "prospect", "player_id": 8484177, "team": "NJD", "updated_at": "2026-12-02"}
+{"full_name": "Lenni Hameenaho", "kind": "roster", "player_id": 8484177, "team": "NJD", "updated_at": "2026-12-02"}
 {"full_name": "Riley Heidt", "kind": "prospect", "player_id": 8484178, "team": "MIN", "updated_at": "2026-12-02"}
 {"full_name": "Beckett Hendrickson", "kind": "prospect", "player_id": 8484179, "team": "BOS", "updated_at": "2026-12-02"}
 {"full_name": "Samuel Honzek", "kind": "roster", "player_id": 8484180, "team": "CGY", "updated_at": "2026-11-13"}
