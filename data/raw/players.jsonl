@@ -62,7 +62,7 @@
 {"full_name": "Chris Tanev", "kind": "roster", "player_id": 8475690, "team": "TOR", "updated_at": "2026-12-02"}
 {"full_name": "Mats Zuccarello", "kind": "roster", "player_id": 8475692, "team": "LAK", "updated_at": "2026-12-02"}
 {"full_name": "Calvin Pickard", "kind": "roster", "player_id": 8475717, "team": "MIN", "updated_at": "2026-12-02"}
-{"full_name": "Justin Holl", "kind": "roster", "player_id": 8475718, "team": "WSH", "updated_at": "2026-12-02"}
+{"full_name": "Justin Holl", "kind": "prospect", "player_id": 8475718, "team": "WSH", "updated_at": "2026-12-02"}
 {"full_name": "Jason Zucker", "kind": "roster", "player_id": 8475722, "team": "BUF", "updated_at": "2026-12-02"}
 {"full_name": "Tyler Toffoli", "kind": "roster", "player_id": 8475726, "team": "SJS", "updated_at": "2026-12-02"}
 {"full_name": "Charlie Coyle", "kind": "roster", "player_id": 8475745, "team": "CBJ", "updated_at": "2026-12-02"}
@@ -1162,6 +1162,7 @@
 {"full_name": "Matt Copponi", "kind": "prospect", "player_id": 8484491, "team": "EDM", "updated_at": "2026-12-02"}
 {"full_name": "Egor Velmakin", "kind": "prospect", "player_id": 8484493, "team": "CAR", "updated_at": "2026-12-02"}
 {"full_name": "Aiden Fink", "kind": "prospect", "player_id": 8484494, "team": "NSH", "updated_at": "2026-12-02"}
+{"full_name": "Maros Jedlicka", "kind": "prospect", "player_id": 8484497, "team": "COL", "updated_at": "2026-12-02"}
 {"full_name": "Connor Punnett", "kind": "prospect", "player_id": 8484523, "team": "DAL", "updated_at": "2026-12-02"}
 {"full_name": "Finn Harding", "kind": "prospect", "player_id": 8484525, "team": "PIT", "updated_at": "2026-12-02"}
 {"full_name": "Tyler Thorpe", "kind": "prospect", "player_id": 8484533, "team": "MTL", "updated_at": "2026-12-02"}
