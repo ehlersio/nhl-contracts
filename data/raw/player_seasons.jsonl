@@ -13288,7 +13288,7 @@
 {"birth_date": "1991-11-01", "full_name": "Tyler Pitlick", "key": "8475752|2022-23|STL", "player_id": 8475752, "position": "C", "season": "2022-23", "team": "STL", "updated_at": "2026-11-16"}
 {"birth_date": "1991-11-01", "full_name": "Tyler Pitlick", "key": "8475752|2023-24|NYR", "player_id": 8475752, "position": "C", "season": "2023-24", "team": "NYR", "updated_at": "2026-11-16"}
 {"birth_date": "1991-11-01", "full_name": "Tyler Pitlick", "key": "8475752|2025-26|MIN", "player_id": 8475752, "position": "C", "season": "2025-26", "team": "MIN", "updated_at": "2026-11-16"}
-{"birth_date": null, "full_name": "Tyler Pitlick", "key": "8475752|2026-27|MIN", "player_id": 8475752, "position": "C", "season": "2026-27", "team": "MIN", "updated_at": "2026-12-03"}
+{"birth_date": "1991-11-01", "full_name": "Tyler Pitlick", "key": "8475752|2026-27|MIN", "player_id": 8475752, "position": "C", "season": "2026-27", "team": "MIN", "updated_at": "2026-12-03"}
 {"birth_date": "1992-03-20", "full_name": "Justin Faulk", "key": "8475753|2011-12|CAR", "player_id": 8475753, "position": "D", "season": "2011-12", "team": "CAR", "updated_at": "2026-11-16"}
 {"birth_date": "1992-03-20", "full_name": "Justin Faulk", "key": "8475753|2012-13|CAR", "player_id": 8475753, "position": "D", "season": "2012-13", "team": "CAR", "updated_at": "2026-11-16"}
 {"birth_date": "1992-03-20", "full_name": "Justin Faulk", "key": "8475753|2013-14|CAR", "player_id": 8475753, "position": "D", "season": "2013-14", "team": "CAR", "updated_at": "2026-11-16"}
@@ -13972,7 +13972,7 @@
 {"birth_date": "1992-05-13", "full_name": "Mark Stone", "key": "8475913|2023-24|VGK", "player_id": 8475913, "position": "R", "season": "2023-24", "team": "VGK", "updated_at": "2026-11-16"}
 {"birth_date": "1992-05-13", "full_name": "Mark Stone", "key": "8475913|2024-25|VGK", "player_id": 8475913, "position": "R", "season": "2024-25", "team": "VGK", "updated_at": "2026-11-16"}
 {"birth_date": "1992-05-13", "full_name": "Mark Stone", "key": "8475913|2025-26|VGK", "player_id": 8475913, "position": "R", "season": "2025-26", "team": "VGK", "updated_at": "2026-11-16"}
-{"birth_date": "1992-05-13", "full_name": "Mark Stone", "key": "8475913|2026-27|VGK", "player_id": 8475913, "position": "R", "season": "2026-27", "team": "VGK", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Mark Stone", "key": "8475913|2026-27|VGK", "player_id": 8475913, "position": "R", "season": "2026-27", "team": "VGK", "updated_at": "2026-12-03"}
 {"birth_date": "1990-06-03", "full_name": "Jason Akeson", "key": "8475917|2012-13|PHI", "player_id": 8475917, "position": "R", "season": "2012-13", "team": "PHI", "updated_at": "2026-11-16"}
 {"birth_date": "1990-06-03", "full_name": "Jason Akeson", "key": "8475917|2013-14|PHI", "player_id": 8475917, "position": "R", "season": "2013-14", "team": "PHI", "updated_at": "2026-11-16"}
 {"birth_date": "1990-06-03", "full_name": "Jason Akeson", "key": "8475917|2014-15|PHI", "player_id": 8475917, "position": "R", "season": "2014-15", "team": "PHI", "updated_at": "2026-11-16"}
@@ -16723,7 +16723,7 @@
 {"birth_date": "1995-08-03", "full_name": "Shea Theodore", "key": "8477447|2023-24|VGK", "player_id": 8477447, "position": "D", "season": "2023-24", "team": "VGK", "updated_at": "2026-11-16"}
 {"birth_date": "1995-08-03", "full_name": "Shea Theodore", "key": "8477447|2024-25|VGK", "player_id": 8477447, "position": "D", "season": "2024-25", "team": "VGK", "updated_at": "2026-11-16"}
 {"birth_date": "1995-08-03", "full_name": "Shea Theodore", "key": "8477447|2025-26|VGK", "player_id": 8477447, "position": "D", "season": "2025-26", "team": "VGK", "updated_at": "2026-11-16"}
-{"birth_date": null, "full_name": "Shea Theodore", "key": "8477447|2026-27|VGK", "player_id": 8477447, "position": "D", "season": "2026-27", "team": "VGK", "updated_at": "2026-12-03"}
+{"birth_date": "1995-08-03", "full_name": "Shea Theodore", "key": "8477447|2026-27|VGK", "player_id": 8477447, "position": "D", "season": "2026-27", "team": "VGK", "updated_at": "2026-12-03"}
 {"birth_date": "1994-11-30", "full_name": "Marko Dano", "key": "8477448|2014-15|CBJ", "player_id": 8477448, "position": "C", "season": "2014-15", "team": "CBJ", "updated_at": "2026-11-16"}
 {"birth_date": "1994-11-30", "full_name": "Marko Dano", "key": "8477448|2015-16|CHI", "player_id": 8477448, "position": "C", "season": "2015-16", "team": "CHI", "updated_at": "2026-11-16"}
 {"birth_date": "1994-11-30", "full_name": "Marko Dano", "key": "8477448|2015-16|WPG", "player_id": 8477448, "position": "C", "season": "2015-16", "team": "WPG", "updated_at": "2026-11-16"}
@@ -19586,7 +19586,7 @@
 {"birth_date": "1998-02-04", "full_name": "Beck Malenstyn", "key": "8479359|2023-24|WSH", "player_id": 8479359, "position": "L", "season": "2023-24", "team": "WSH", "updated_at": "2026-11-16"}
 {"birth_date": "1998-02-04", "full_name": "Beck Malenstyn", "key": "8479359|2024-25|BUF", "player_id": 8479359, "position": "L", "season": "2024-25", "team": "BUF", "updated_at": "2026-11-16"}
 {"birth_date": "1998-02-04", "full_name": "Beck Malenstyn", "key": "8479359|2025-26|BUF", "player_id": 8479359, "position": "L", "season": "2025-26", "team": "BUF", "updated_at": "2026-11-16"}
-{"birth_date": "1998-02-04", "full_name": "Beck Malenstyn", "key": "8479359|2026-27|BUF", "player_id": 8479359, "position": "L", "season": "2026-27", "team": "BUF", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Beck Malenstyn", "key": "8479359|2026-27|BUF", "player_id": 8479359, "position": "L", "season": "2026-27", "team": "BUF", "updated_at": "2026-12-03"}
 {"birth_date": "1998-07-12", "full_name": "Joseph Woll", "key": "8479361|2021-22|TOR", "player_id": 8479361, "position": "G", "season": "2021-22", "team": "TOR", "updated_at": "2026-11-16"}
 {"birth_date": "1998-07-12", "full_name": "Joseph Woll", "key": "8479361|2022-23|TOR", "player_id": 8479361, "position": "G", "season": "2022-23", "team": "TOR", "updated_at": "2026-11-16"}
 {"birth_date": "1998-07-12", "full_name": "Joseph Woll", "key": "8479361|2023-24|TOR", "player_id": 8479361, "position": "G", "season": "2023-24", "team": "TOR", "updated_at": "2026-11-16"}
@@ -23281,7 +23281,7 @@
 {"birth_date": "2004-12-09", "full_name": "Matvei Michkov", "key": "8484387|2025-26|PHI", "player_id": 8484387, "position": "R", "season": "2025-26", "team": "PHI", "updated_at": "2026-11-16"}
 {"birth_date": "2004-12-09", "full_name": "Matvei Michkov", "key": "8484387|2026-27|PHI", "player_id": 8484387, "position": "R", "season": "2026-27", "team": "PHI", "updated_at": "2026-11-16"}
 {"birth_date": "2005-02-15", "full_name": "Daniil But", "key": "8484388|2025-26|UTA", "player_id": 8484388, "position": "L", "season": "2025-26", "team": "UTA", "updated_at": "2026-11-16"}
-{"birth_date": "2005-02-15", "full_name": "Daniil But", "key": "8484388|2026-27|UTA", "player_id": 8484388, "position": "L", "season": "2026-27", "team": "UTA", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Daniil But", "key": "8484388|2026-27|UTA", "player_id": 8484388, "position": "L", "season": "2026-27", "team": "UTA", "updated_at": "2026-12-03"}
 {"birth_date": "2004-09-20", "full_name": "Roman Kantserov", "key": "8484390|2026-27|CHI", "player_id": 8484390, "position": "R", "season": "2026-27", "team": "CHI", "updated_at": "2026-11-16"}
 {"birth_date": "2005-09-14", "full_name": "Felix Unger Sörum", "key": "8484392|2025-26|CAR", "player_id": 8484392, "position": "R", "season": "2025-26", "team": "CAR", "updated_at": "2026-11-16"}
 {"birth_date": "2005-09-14", "full_name": "Felix Unger Sörum", "key": "8484392|2026-27|CAR", "player_id": 8484392, "position": "R", "season": "2026-27", "team": "CAR", "updated_at": "2026-11-16"}
