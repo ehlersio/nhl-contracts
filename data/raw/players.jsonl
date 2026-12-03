@@ -994,7 +994,7 @@
 {"full_name": "Michael Callow", "kind": "prospect", "player_id": 8483770, "team": "ANA", "updated_at": "2026-12-03"}
 {"full_name": "Sandis Vilmanis", "kind": "roster", "player_id": 8483771, "team": "FLA", "updated_at": "2026-12-03"}
 {"full_name": "Vladimir Grudinin", "kind": "prospect", "player_id": 8483773, "team": "CAR", "updated_at": "2026-12-03"}
-{"full_name": "Cole Knuble", "kind": "prospect", "player_id": 8483787, "team": "PHI", "updated_at": "2026-12-03"}
+{"full_name": "Cole Knuble", "kind": "roster", "player_id": 8483787, "team": "PHI", "updated_at": "2026-12-03"}
 {"full_name": "Andrei Kuzmenko", "kind": "prospect", "player_id": 8483808, "team": "PIT", "updated_at": "2026-12-03"}
 {"full_name": "Joe Fleming", "kind": "prospect", "player_id": 8483829, "team": "VGK", "updated_at": "2026-12-03"}
 {"full_name": "Atley Calvert", "kind": "roster", "player_id": 8483833, "team": "PIT", "updated_at": "2026-12-03"}
@@ -1004,6 +1004,7 @@
 {"full_name": "Kai Schwindt", "kind": "prospect", "player_id": 8483878, "team": "FLA", "updated_at": "2026-12-03"}
 {"full_name": "Braeden Bowman", "kind": "roster", "player_id": 8483890, "team": "VGK", "updated_at": "2026-12-03"}
 {"full_name": "Riley Mercer", "kind": "prospect", "player_id": 8483918, "team": "MIN", "updated_at": "2026-12-03"}
+{"full_name": "Ivan Ivan", "kind": "roster", "player_id": 8483930, "team": "BOS", "updated_at": "2026-12-03"}
 {"full_name": "Parker Ford", "kind": "prospect", "player_id": 8484135, "team": "WPG", "updated_at": "2026-12-03"}
 {"full_name": "Max Sasson", "kind": "roster", "player_id": 8484136, "team": "NYR", "updated_at": "2026-12-03"}
 {"full_name": "Beau Akey", "kind": "prospect", "player_id": 8484139, "team": "EDM", "updated_at": "2026-12-03"}
