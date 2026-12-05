@@ -303,6 +303,7 @@
 {"full_name": "Glenn Gawdin", "kind": "roster", "player_id": 8478446, "team": "NYR", "updated_at": "2026-12-05"}
 {"full_name": "Roope Hintz", "kind": "roster", "player_id": 8478449, "team": "DAL", "updated_at": "2026-12-05"}
 {"full_name": "Parker Wotherspoon", "kind": "roster", "player_id": 8478450, "team": "VGK", "updated_at": "2026-12-05"}
+{"full_name": "Caleb Jones", "kind": "roster", "player_id": 8478452, "team": "BUF", "updated_at": "2026-12-05"}
 {"full_name": "Noah Juulsen", "kind": "roster", "player_id": 8478454, "team": "COL", "updated_at": "2026-12-05"}
 {"full_name": "Jack Roslovic", "kind": "roster", "player_id": 8478458, "team": "TOR", "updated_at": "2026-12-05"}
 {"full_name": "Zach Werenski", "kind": "roster", "player_id": 8478460, "team": "CBJ", "updated_at": "2026-12-05"}
@@ -696,7 +697,7 @@
 {"full_name": "Maksim Berezkin", "kind": "prospect", "player_id": 8482202, "team": "EDM", "updated_at": "2026-12-05"}
 {"full_name": "Will Cranley", "kind": "prospect", "player_id": 8482205, "team": "STL", "updated_at": "2026-12-05"}
 {"full_name": "Ethan Cardwell", "kind": "prospect", "player_id": 8482206, "team": "SJS", "updated_at": "2026-12-05"}
-{"full_name": "Riley Duran", "kind": "roster", "player_id": 8482213, "team": "BOS", "updated_at": "2026-12-05"}
+{"full_name": "Riley Duran", "kind": "prospect", "player_id": 8482213, "team": "BOS", "updated_at": "2026-12-05"}
 {"full_name": "Artem Shlaine", "kind": "prospect", "player_id": 8482214, "team": "DAL", "updated_at": "2026-12-05"}
 {"full_name": "Matteo Costantini", "kind": "prospect", "player_id": 8482219, "team": "BUF", "updated_at": "2026-12-05"}
 {"full_name": "Devon Levi", "kind": "roster", "player_id": 8482221, "team": "EDM", "updated_at": "2026-12-05"}
