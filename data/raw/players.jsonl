@@ -77,7 +77,7 @@
 {"full_name": "Tyler Seguin", "kind": "roster", "player_id": 8475794, "team": "DAL", "updated_at": "2026-12-05"}
 {"full_name": "Dylan McIlrath", "kind": "prospect", "player_id": 8475795, "team": "WSH", "updated_at": "2026-12-05"}
 {"full_name": "Mikael Granlund", "kind": "roster", "player_id": 8475798, "team": "ANA", "updated_at": "2026-12-05"}
-{"full_name": "Nino Niederreiter", "kind": "roster", "player_id": 8475799, "team": "WPG", "updated_at": "2026-12-05"}
+{"full_name": "Nino Niederreiter", "kind": "roster", "player_id": 8475799, "team": "NSH", "updated_at": "2026-12-05"}
 {"full_name": "Scott Wedgewood", "kind": "roster", "player_id": 8475809, "team": "COL", "updated_at": "2026-12-05"}
 {"full_name": "Bryan Rust", "kind": "roster", "player_id": 8475810, "team": "PIT", "updated_at": "2026-12-05"}
 {"full_name": "Philipp Grubauer", "kind": "roster", "player_id": 8475831, "team": "SEA", "updated_at": "2026-12-05"}
@@ -514,7 +514,7 @@
 {"full_name": "Michael Kesselring", "kind": "roster", "player_id": 8480891, "team": "SJS", "updated_at": "2026-12-05"}
 {"full_name": "Kirill Marchenko", "kind": "roster", "player_id": 8480893, "team": "TOR", "updated_at": "2026-12-05"}
 {"full_name": "Kevin Lankinen", "kind": "roster", "player_id": 8480947, "team": "VAN", "updated_at": "2026-12-05"}
-{"full_name": "Ilya Lyubushkin", "kind": "roster", "player_id": 8480950, "team": "NSH", "updated_at": "2026-12-05"}
+{"full_name": "Ilya Lyubushkin", "kind": "roster", "player_id": 8480950, "team": "WPG", "updated_at": "2026-12-05"}
 {"full_name": "Semyon Der-Arguchintsev", "kind": "prospect", "player_id": 8480977, "team": "TOR", "updated_at": "2026-12-05"}
 {"full_name": "Connor Dewar", "kind": "roster", "player_id": 8480980, "team": "PIT", "updated_at": "2026-12-05"}
 {"full_name": "Joel Hofer", "kind": "roster", "player_id": 8480981, "team": "STL", "updated_at": "2026-12-05"}
