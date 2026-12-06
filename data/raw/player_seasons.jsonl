@@ -22604,6 +22604,7 @@
 {"birth_date": "2002-11-14", "full_name": "Jesper Wallstedt", "key": "8482661|2026-27|MIN", "player_id": 8482661, "position": "G", "season": "2026-27", "team": "MIN", "updated_at": "2026-11-16"}
 {"birth_date": "2003-03-04", "full_name": "Dylan Duke", "key": "8482663|2024-25|TBL", "player_id": 8482663, "position": "L", "season": "2024-25", "team": "TBL", "updated_at": "2026-11-16"}
 {"birth_date": "2003-03-04", "full_name": "Dylan Duke", "key": "8482663|2025-26|TBL", "player_id": 8482663, "position": "L", "season": "2025-26", "team": "TBL", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Dylan Duke", "key": "8482663|2026-27|TBL", "player_id": 8482663, "position": "L", "season": "2026-27", "team": "TBL", "updated_at": "2026-12-06"}
 {"birth_date": "2002-11-05", "full_name": "Matty Beniers", "key": "8482665|2021-22|SEA", "player_id": 8482665, "position": "C", "season": "2021-22", "team": "SEA", "updated_at": "2026-11-16"}
 {"birth_date": "2002-11-05", "full_name": "Matty Beniers", "key": "8482665|2022-23|SEA", "player_id": 8482665, "position": "C", "season": "2022-23", "team": "SEA", "updated_at": "2026-11-16"}
 {"birth_date": "2002-11-05", "full_name": "Matty Beniers", "key": "8482665|2023-24|SEA", "player_id": 8482665, "position": "C", "season": "2023-24", "team": "SEA", "updated_at": "2026-11-16"}
