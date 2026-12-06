@@ -70,6 +70,7 @@
 {"full_name": "Justin Faulk", "kind": "roster", "player_id": 8475753, "team": "DET", "updated_at": "2026-12-06"}
 {"full_name": "Brock Nelson", "kind": "roster", "player_id": 8475754, "team": "COL", "updated_at": "2026-12-06"}
 {"full_name": "Cam Fowler", "kind": "roster", "player_id": 8475764, "team": "STL", "updated_at": "2026-12-06"}
+{"full_name": "Vladimir Tarasenko", "kind": "roster", "player_id": 8475765, "team": "NYR", "updated_at": "2026-12-06"}
 {"full_name": "Jaden Schwartz", "kind": "roster", "player_id": 8475768, "team": "COL", "updated_at": "2026-12-06"}
 {"full_name": "Zach Hyman", "kind": "roster", "player_id": 8475786, "team": "EDM", "updated_at": "2026-12-06"}
 {"full_name": "Erik Gudbranson", "kind": "roster", "player_id": 8475790, "team": "CBJ", "updated_at": "2026-12-06"}
@@ -781,6 +782,7 @@
 {"full_name": "Ville Koivunen", "kind": "roster", "player_id": 8482758, "team": "PIT", "updated_at": "2026-12-06"}
 {"full_name": "Viljami Marjala", "kind": "roster", "player_id": 8482759, "team": "EDM", "updated_at": "2026-12-06"}
 {"full_name": "Carl Lindbom", "kind": "prospect", "player_id": 8482761, "team": "VGK", "updated_at": "2026-12-06"}
+{"full_name": "Simon Edvinsson", "kind": "roster", "player_id": 8482762, "team": "DET", "updated_at": "2026-12-06"}
 {"full_name": "Isak Rosen", "kind": "roster", "player_id": 8482765, "team": "WPG", "updated_at": "2026-12-06"}
 {"full_name": "William Stromgren", "kind": "prospect", "player_id": 8482766, "team": "CGY", "updated_at": "2026-12-06"}
 {"full_name": "Fedor Svechkov", "kind": "roster", "player_id": 8482768, "team": "COL", "updated_at": "2026-12-06"}
