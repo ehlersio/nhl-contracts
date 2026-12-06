@@ -736,7 +736,7 @@
 {"full_name": "Josh Doan", "kind": "roster", "player_id": 8482659, "team": "BUF", "updated_at": "2026-12-06"}
 {"full_name": "Kent Johnson", "kind": "roster", "player_id": 8482660, "team": "CBJ", "updated_at": "2026-12-06"}
 {"full_name": "Jesper Wallstedt", "kind": "roster", "player_id": 8482661, "team": "MIN", "updated_at": "2026-12-06"}
-{"full_name": "Dylan Duke", "kind": "roster", "player_id": 8482663, "team": "TBL", "updated_at": "2026-12-06"}
+{"full_name": "Dylan Duke", "kind": "prospect", "player_id": 8482663, "team": "TBL", "updated_at": "2026-12-06"}
 {"full_name": "Matty Beniers", "kind": "roster", "player_id": 8482665, "team": "SEA", "updated_at": "2026-12-06"}
 {"full_name": "Scott Morrow", "kind": "roster", "player_id": 8482666, "team": "NYR", "updated_at": "2026-12-06"}
 {"full_name": "William Eklund", "kind": "roster", "player_id": 8482667, "team": "OTT", "updated_at": "2026-12-06"}
