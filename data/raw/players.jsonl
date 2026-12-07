@@ -245,7 +245,7 @@
 {"full_name": "Thatcher Demko", "kind": "roster", "player_id": 8477967, "team": "VAN", "updated_at": "2026-12-07"}
 {"full_name": "Alex Nedeljkovic", "kind": "roster", "player_id": 8477968, "team": "SJS", "updated_at": "2026-12-07"}
 {"full_name": "Marcus Pettersson", "kind": "roster", "player_id": 8477969, "team": "NYR", "updated_at": "2026-12-07"}
-{"full_name": "Andreas Englund", "kind": "roster", "player_id": 8477971, "team": "DET", "updated_at": "2026-12-07"}
+{"full_name": "Andreas Englund", "kind": "roster", "player_id": 8477971, "team": "CGY", "updated_at": "2026-12-07"}
 {"full_name": "Brandon Montour", "kind": "roster", "player_id": 8477986, "team": "SEA", "updated_at": "2026-12-07"}
 {"full_name": "Ryan Donato", "kind": "roster", "player_id": 8477987, "team": "CHI", "updated_at": "2026-12-07"}
 {"full_name": "Christian Dvorak", "kind": "roster", "player_id": 8477989, "team": "PHI", "updated_at": "2026-12-07"}
@@ -1311,6 +1311,7 @@
 {"full_name": "Hayden Paupanekis", "kind": "prospect", "player_id": 8485380, "team": "MTL", "updated_at": "2026-12-07"}
 {"full_name": "Justin Carbonneau", "kind": "prospect", "player_id": 8485382, "team": "STL", "updated_at": "2026-12-07"}
 {"full_name": "Jake O'Brien", "kind": "prospect", "player_id": 8485383, "team": "SEA", "updated_at": "2026-12-07"}
+{"full_name": "Braeden Cootes", "kind": "roster", "player_id": 8485385, "team": "VAN", "updated_at": "2026-12-07"}
 {"full_name": "Victor Eklund", "kind": "roster", "player_id": 8485388, "team": "NYI", "updated_at": "2026-12-07"}
 {"full_name": "Blake Fiddler", "kind": "prospect", "player_id": 8485389, "team": "SEA", "updated_at": "2026-12-07"}
 {"full_name": "Conrad Fondrk", "kind": "prospect", "player_id": 8485390, "team": "NJD", "updated_at": "2026-12-07"}
