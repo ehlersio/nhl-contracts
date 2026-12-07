@@ -23230,7 +23230,7 @@
 {"birth_date": "2005-05-29", "full_name": "Otto Stenberg", "key": "8484230|2026-27|STL", "player_id": 8484230, "position": "C", "season": "2026-27", "team": "STL", "updated_at": "2026-11-16"}
 {"birth_date": "2004-11-16", "full_name": "Aydar Suniev", "key": "8484234|2024-25|CGY", "player_id": 8484234, "position": "L", "season": "2024-25", "team": "CGY", "updated_at": "2026-11-16"}
 {"birth_date": "2004-11-16", "full_name": "Aydar Suniev", "key": "8484234|2025-26|CGY", "player_id": 8484234, "position": "L", "season": "2025-26", "team": "CGY", "updated_at": "2026-11-16"}
-{"birth_date": "2004-11-16", "full_name": "Aydar Suniev", "key": "8484234|2026-27|CGY", "player_id": 8484234, "position": "L", "season": "2026-27", "team": "CGY", "updated_at": "2026-12-07"}
+{"birth_date": null, "full_name": "Aydar Suniev", "key": "8484234|2026-27|CGY", "player_id": 8484234, "position": "L", "season": "2026-27", "team": "CGY", "updated_at": "2026-12-07"}
 {"birth_date": "2005-02-09", "full_name": "Tom Willander", "key": "8484240|2025-26|VAN", "player_id": 8484240, "position": "D", "season": "2025-26", "team": "VAN", "updated_at": "2026-11-16"}
 {"birth_date": "2005-02-09", "full_name": "Tom Willander", "key": "8484240|2026-27|VAN", "player_id": 8484240, "position": "D", "season": "2026-27", "team": "VAN", "updated_at": "2026-11-16"}
 {"birth_date": "2005-02-06", "full_name": "Matthew Wood", "key": "8484241|2024-25|NSH", "player_id": 8484241, "position": "R", "season": "2024-25", "team": "NSH", "updated_at": "2026-11-16"}
@@ -23368,6 +23368,7 @@
 {"birth_date": "2006-04-11", "full_name": "Anton Silaev", "key": "8484987|2026-27|NJD", "player_id": 8484987, "position": "D", "season": "2026-27", "team": "NJD", "updated_at": "2026-11-16"}
 {"birth_date": "2005-11-30", "full_name": "Igor Chernyshov", "key": "8484994|2025-26|SJS", "player_id": 8484994, "position": "L", "season": "2025-26", "team": "SJS", "updated_at": "2026-11-16"}
 {"birth_date": "2005-11-30", "full_name": "Igor Chernyshov", "key": "8484994|2026-27|SJS", "player_id": 8484994, "position": "L", "season": "2026-27", "team": "SJS", "updated_at": "2026-11-16"}
+{"birth_date": "2003-03-27", "full_name": "Ilya Nabokov", "key": "8484996|2026-27|COL", "player_id": 8484996, "position": "G", "season": "2026-27", "team": "COL", "updated_at": "2026-12-07"}
 {"birth_date": "2006-07-18", "full_name": "Ilya Protas", "key": "8484999|2025-26|WSH", "player_id": 8484999, "position": "L", "season": "2025-26", "team": "WSH", "updated_at": "2026-11-16"}
 {"birth_date": null, "full_name": "Ilya Protas", "key": "8484999|2026-27|WSH", "player_id": 8484999, "position": "L", "season": "2026-27", "team": "WSH", "updated_at": "2026-11-19"}
 {"birth_date": "2004-02-20", "full_name": "Nikita Prishchepov", "key": "8485105|2024-25|COL", "player_id": 8485105, "position": "C", "season": "2024-25", "team": "COL", "updated_at": "2026-11-16"}
