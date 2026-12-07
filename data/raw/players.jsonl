@@ -369,7 +369,7 @@
 {"full_name": "Brett Howden", "kind": "roster", "player_id": 8479353, "team": "VGK", "updated_at": "2026-12-07"}
 {"full_name": "Beck Malenstyn", "kind": "roster", "player_id": 8479359, "team": "BUF", "updated_at": "2026-12-07"}
 {"full_name": "Joseph Woll", "kind": "roster", "player_id": 8479361, "team": "PHI", "updated_at": "2026-12-07"}
-{"full_name": "Riley Tufte", "kind": "prospect", "player_id": 8479362, "team": "NJD", "updated_at": "2026-12-07"}
+{"full_name": "Riley Tufte", "kind": "roster", "player_id": 8479362, "team": "NJD", "updated_at": "2026-12-07"}
 {"full_name": "Trent Frederic", "kind": "roster", "player_id": 8479365, "team": "EDM", "updated_at": "2026-12-07"}
 {"full_name": "Max Jones", "kind": "roster", "player_id": 8479368, "team": "EDM", "updated_at": "2026-12-07"}
 {"full_name": "Andrew Peeke", "kind": "roster", "player_id": 8479369, "team": "UTA", "updated_at": "2026-12-07"}
@@ -1087,9 +1087,10 @@
 {"full_name": "Sam Malinski", "kind": "roster", "player_id": 8484258, "team": "COL", "updated_at": "2026-12-07"}
 {"full_name": "Travis Mitchell", "kind": "roster", "player_id": 8484262, "team": "ANA", "updated_at": "2026-12-07"}
 {"full_name": "Nikita Tolopilo", "kind": "roster", "player_id": 8484268, "team": "VAN", "updated_at": "2026-11-23"}
-{"full_name": "Cole McWard", "kind": "roster", "player_id": 8484287, "team": "TOR", "updated_at": "2026-12-01"}
+{"full_name": "Cole McWard", "kind": "roster", "player_id": 8484287, "team": "TOR", "updated_at": "2026-12-07"}
 {"full_name": "Uvis Balinskis", "kind": "roster", "player_id": 8484304, "team": "FLA", "updated_at": "2026-12-07"}
 {"full_name": "Zach Metsa", "kind": "roster", "player_id": 8484305, "team": "BUF", "updated_at": "2026-12-07"}
+{"full_name": "Tristan Allard", "kind": "roster", "player_id": 8484310, "team": "TBL", "updated_at": "2026-12-07"}
 {"full_name": "Georgii Romanov", "kind": "prospect", "player_id": 8484312, "team": "STL", "updated_at": "2026-12-07"}
 {"full_name": "Nikolas Matinpalo", "kind": "roster", "player_id": 8484321, "team": "OTT", "updated_at": "2026-12-07"}
 {"full_name": "Dmitri Simashev", "kind": "roster", "player_id": 8484386, "team": "UTA", "updated_at": "2026-12-07"}
