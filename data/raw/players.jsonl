@@ -397,6 +397,7 @@
 {"full_name": "Konstantin Volkov", "kind": "prospect", "player_id": 8479549, "team": "NSH", "updated_at": "2026-12-08"}
 {"full_name": "Vincent Desharnais", "kind": "roster", "player_id": 8479576, "team": "WSH", "updated_at": "2026-12-08"}
 {"full_name": "Casey Fitzgerald", "kind": "prospect", "player_id": 8479578, "team": "FLA", "updated_at": "2026-12-08"}
+{"full_name": "Dylan Gambrell", "kind": "roster", "player_id": 8479580, "team": "MIN", "updated_at": "2026-12-08"}
 {"full_name": "Michael Eyssimont", "kind": "roster", "player_id": 8479591, "team": "BOS", "updated_at": "2026-11-29"}
 {"full_name": "Nikolai Chebykin", "kind": "prospect", "player_id": 8479599, "team": "TOR", "updated_at": "2026-12-08"}
 {"full_name": "Michael Carcone", "kind": "roster", "player_id": 8479619, "team": "UTA", "updated_at": "2026-12-08"}
@@ -1178,7 +1179,7 @@
 {"full_name": "Djibril Toure", "kind": "prospect", "player_id": 8484534, "team": "OTT", "updated_at": "2026-12-08"}
 {"full_name": "Julius Sumpf", "kind": "prospect", "player_id": 8484549, "team": "CHI", "updated_at": "2026-12-08"}
 {"full_name": "Matyas Melovsky", "kind": "prospect", "player_id": 8484616, "team": "NJD", "updated_at": "2026-12-08"}
-{"full_name": "Carter Yakemchuk", "kind": "roster", "player_id": 8484759, "team": "OTT", "updated_at": "2026-11-24"}
+{"full_name": "Carter Yakemchuk", "kind": "roster", "player_id": 8484759, "team": "OTT", "updated_at": "2026-12-08"}
 {"full_name": "Nathan Villeneuve", "kind": "prospect", "player_id": 8484760, "team": "SEA", "updated_at": "2026-12-08"}
 {"full_name": "Marek Vanacker", "kind": "prospect", "player_id": 8484761, "team": "CHI", "updated_at": "2026-12-08"}
 {"full_name": "Beckett Sennecke", "kind": "roster", "player_id": 8484762, "team": "ANA", "updated_at": "2026-12-08"}
