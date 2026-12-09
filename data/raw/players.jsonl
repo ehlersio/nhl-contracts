@@ -112,7 +112,7 @@
 {"full_name": "Jonathan Huberdeau", "kind": "roster", "player_id": 8476456, "team": "CGY", "updated_at": "2026-12-09"}
 {"full_name": "Adam Larsson", "kind": "roster", "player_id": 8476457, "team": "SEA", "updated_at": "2026-12-09"}
 {"full_name": "Ryan Strome", "kind": "roster", "player_id": 8476458, "team": "CGY", "updated_at": "2026-12-09"}
-{"full_name": "Mika Zibanejad", "kind": "roster", "player_id": 8476459, "team": "NYR", "updated_at": "2026-12-08"}
+{"full_name": "Mika Zibanejad", "kind": "roster", "player_id": 8476459, "team": "NYR", "updated_at": "2026-12-09"}
 {"full_name": "Mark Scheifele", "kind": "roster", "player_id": 8476460, "team": "WPG", "updated_at": "2026-12-09"}
 {"full_name": "Sean Couturier", "kind": "roster", "player_id": 8476461, "team": "PHI", "updated_at": "2026-12-09"}
 {"full_name": "Dougie Hamilton", "kind": "roster", "player_id": 8476462, "team": "NJD", "updated_at": "2026-12-09"}
@@ -695,7 +695,7 @@
 {"full_name": "Ronan Seeley", "kind": "prospect", "player_id": 8482187, "team": "CAR", "updated_at": "2026-12-09"}
 {"full_name": "Isaak Phillips", "kind": "prospect", "player_id": 8482192, "team": "WPG", "updated_at": "2026-12-09"}
 {"full_name": "Dylan Garand", "kind": "roster", "player_id": 8482193, "team": "NYR", "updated_at": "2026-12-09"}
-{"full_name": "Ethan Edwards", "kind": "prospect", "player_id": 8482194, "team": "NJD", "updated_at": "2026-12-09"}
+{"full_name": "Ethan Edwards", "kind": "roster", "player_id": 8482194, "team": "NJD", "updated_at": "2026-12-09"}
 {"full_name": "Gage Goncalves", "kind": "roster", "player_id": 8482201, "team": "TBL", "updated_at": "2026-12-09"}
 {"full_name": "Maksim Berezkin", "kind": "prospect", "player_id": 8482202, "team": "EDM", "updated_at": "2026-12-09"}
 {"full_name": "Will Cranley", "kind": "prospect", "player_id": 8482205, "team": "STL", "updated_at": "2026-12-09"}
@@ -836,7 +836,7 @@
 {"full_name": "Daniil Pylenkov", "kind": "prospect", "player_id": 8482944, "team": "TBL", "updated_at": "2026-12-09"}
 {"full_name": "Ivan Vorobyov", "kind": "prospect", "player_id": 8482945, "team": "STL", "updated_at": "2026-12-09"}
 {"full_name": "Arsenii Sergeev", "kind": "prospect", "player_id": 8482949, "team": "CGY", "updated_at": "2026-12-09"}
-{"full_name": "Taylor Makar", "kind": "roster", "player_id": 8482953, "team": "COL", "updated_at": "2026-12-09"}
+{"full_name": "Taylor Makar", "kind": "prospect", "player_id": 8482953, "team": "COL", "updated_at": "2026-12-09"}
 {"full_name": "Arber Xhekaj", "kind": "roster", "player_id": 8482964, "team": "MTL", "updated_at": "2026-12-09"}
 {"full_name": "Jet Greaves", "kind": "roster", "player_id": 8482982, "team": "CBJ", "updated_at": "2026-12-09"}
 {"full_name": "Avery Hayes", "kind": "roster", "player_id": 8482993, "team": "PIT", "updated_at": "2026-12-09"}
@@ -864,6 +864,7 @@
 {"full_name": "Jorian Donovan", "kind": "prospect", "player_id": 8483435, "team": "OTT", "updated_at": "2026-12-09"}
 {"full_name": "Artem Duda", "kind": "roster", "player_id": 8483436, "team": "UTA", "updated_at": "2026-12-09"}
 {"full_name": "Josh Filmon", "kind": "prospect", "player_id": 8483439, "team": "NJD", "updated_at": "2026-12-09"}
+{"full_name": "Quinn Finley", "kind": "roster", "player_id": 8483441, "team": "NYI", "updated_at": "2026-12-09"}
 {"full_name": "Jagger Firkus", "kind": "roster", "player_id": 8483442, "team": "SEA", "updated_at": "2026-12-09"}
 {"full_name": "Michael Fisher", "kind": "prospect", "player_id": 8483443, "team": "SJS", "updated_at": "2026-12-09"}
 {"full_name": "Nathan Gaucher", "kind": "prospect", "player_id": 8483444, "team": "ANA", "updated_at": "2026-12-09"}
@@ -1218,6 +1219,7 @@
 {"full_name": "Sam Morton", "kind": "roster", "player_id": 8484821, "team": "CGY", "updated_at": "2026-11-25"}
 {"full_name": "Luke Krys", "kind": "prospect", "player_id": 8484822, "team": "DAL", "updated_at": "2026-12-09"}
 {"full_name": "Justin Hryckowian", "kind": "roster", "player_id": 8484829, "team": "DAL", "updated_at": "2026-12-09"}
+{"full_name": "Ben Steeves", "kind": "roster", "player_id": 8484834, "team": "NJD", "updated_at": "2026-12-09"}
 {"full_name": "Alexis Bernier", "kind": "prospect", "player_id": 8484838, "team": "SEA", "updated_at": "2026-12-09"}
 {"full_name": "Harrison Brunicke", "kind": "prospect", "player_id": 8484839, "team": "PIT", "updated_at": "2026-12-09"}
 {"full_name": "Simon Zether", "kind": "prospect", "player_id": 8484841, "team": "FLA", "updated_at": "2026-12-09"}
