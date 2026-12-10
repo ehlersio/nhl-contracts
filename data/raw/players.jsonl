@@ -291,7 +291,7 @@
 {"full_name": "Erik Cernak", "kind": "roster", "player_id": 8478416, "team": "TBL", "updated_at": "2026-12-10"}
 {"full_name": "Mikko Rantanen", "kind": "roster", "player_id": 8478420, "team": "DAL", "updated_at": "2026-12-10"}
 {"full_name": "A.J. Greer", "kind": "roster", "player_id": 8478421, "team": "ANA", "updated_at": "2026-12-10"}
-{"full_name": "Jansen Harkins", "kind": "roster", "player_id": 8478424, "team": "TBL", "updated_at": "2026-11-23"}
+{"full_name": "Jansen Harkins", "kind": "roster", "player_id": 8478424, "team": "TBL", "updated_at": "2026-12-10"}
 {"full_name": "Sebastian Aho", "kind": "roster", "player_id": 8478427, "team": "CAR", "updated_at": "2026-12-10"}
 {"full_name": "Keegan Kolesar", "kind": "roster", "player_id": 8478434, "team": "DET", "updated_at": "2026-12-10"}
 {"full_name": "Dan Vladar", "kind": "roster", "player_id": 8478435, "team": "PHI", "updated_at": "2026-12-10"}
@@ -1039,7 +1039,7 @@
 {"full_name": "Lukas Dragicevic", "kind": "prospect", "player_id": 8484162, "team": "SEA", "updated_at": "2026-12-10"}
 {"full_name": "Dalibor Dvorsky", "kind": "prospect", "player_id": 8484164, "team": "STL", "updated_at": "2026-12-10"}
 {"full_name": "Adam Fantilli", "kind": "roster", "player_id": 8484166, "team": "CBJ", "updated_at": "2026-12-10"}
-{"full_name": "Oscar Fisker Molgaard", "kind": "prospect", "player_id": 8484168, "team": "SEA", "updated_at": "2026-12-10"}
+{"full_name": "Oscar Fisker Molgaard", "kind": "roster", "player_id": 8484168, "team": "SEA", "updated_at": "2026-12-10"}
 {"full_name": "Drew Fortescue", "kind": "prospect", "player_id": 8484169, "team": "NYR", "updated_at": "2026-12-10"}
 {"full_name": "Jacob Fowler", "kind": "roster", "player_id": 8484170, "team": "MTL", "updated_at": "2026-12-10"}
 {"full_name": "Adam Gajan", "kind": "prospect", "player_id": 8484171, "team": "CHI", "updated_at": "2026-12-10"}
