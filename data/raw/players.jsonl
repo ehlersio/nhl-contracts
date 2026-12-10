@@ -54,7 +54,7 @@
 {"full_name": "Anders Lee", "kind": "roster", "player_id": 8475314, "team": "UTA", "updated_at": "2026-12-10"}
 {"full_name": "Nick Jensen", "kind": "roster", "player_id": 8475324, "team": "ANA", "updated_at": "2026-11-02"}
 {"full_name": "Nic Dowd", "kind": "roster", "player_id": 8475343, "team": "VGK", "updated_at": "2026-12-10"}
-{"full_name": "Justin Dowling", "kind": "roster", "player_id": 8475413, "team": "NYR", "updated_at": "2026-12-10"}
+{"full_name": "Justin Dowling", "kind": "prospect", "player_id": 8475413, "team": "NYR", "updated_at": "2026-12-10"}
 {"full_name": "Brenden Dillon", "kind": "roster", "player_id": 8475455, "team": "NJD", "updated_at": "2026-12-10"}
 {"full_name": "Radko Gudas", "kind": "roster", "player_id": 8475462, "team": "FLA", "updated_at": "2026-12-10"}
 {"full_name": "Cam Talbot", "kind": "roster", "player_id": 8475660, "team": "CBJ", "updated_at": "2026-12-10"}
@@ -1084,7 +1084,7 @@
 {"full_name": "Andrew Strathmann", "kind": "prospect", "player_id": 8484232, "team": "CBJ", "updated_at": "2026-12-10"}
 {"full_name": "Aydar Suniev", "kind": "roster", "player_id": 8484234, "team": "CGY", "updated_at": "2026-12-10"}
 {"full_name": "Brandon Svoboda", "kind": "prospect", "player_id": 8484235, "team": "OTT", "updated_at": "2026-12-10"}
-{"full_name": "Carey Terrance", "kind": "roster", "player_id": 8484236, "team": "NYR", "updated_at": "2026-12-09"}
+{"full_name": "Carey Terrance", "kind": "prospect", "player_id": 8484236, "team": "NYR", "updated_at": "2026-12-10"}
 {"full_name": "Anton Wahlberg", "kind": "roster", "player_id": 8484238, "team": "ANA", "updated_at": "2026-12-10"}
 {"full_name": "Tom Willander", "kind": "roster", "player_id": 8484240, "team": "VAN", "updated_at": "2026-12-10"}
 {"full_name": "Matthew Wood", "kind": "roster", "player_id": 8484241, "team": "SEA", "updated_at": "2026-12-10"}
