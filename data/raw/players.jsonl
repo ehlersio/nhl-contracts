@@ -625,7 +625,7 @@
 {"full_name": "Isak Walther", "kind": "prospect", "player_id": 8481730, "team": "NSH", "updated_at": "2026-12-11"}
 {"full_name": "Andre Lee", "kind": "roster", "player_id": 8481732, "team": "LAK", "updated_at": "2026-12-11"}
 {"full_name": "Maxim Denezhkin", "kind": "prospect", "player_id": 8481734, "team": "EDM", "updated_at": "2026-12-11"}
-{"full_name": "Marc Del Gaizo", "kind": "prospect", "player_id": 8481743, "team": "NYR", "updated_at": "2026-12-11"}
+{"full_name": "Marc Del Gaizo", "kind": "roster", "player_id": 8481743, "team": "NYR", "updated_at": "2026-12-11"}
 {"full_name": "Tomas Mazura", "kind": "prospect", "player_id": 8481752, "team": "EDM", "updated_at": "2026-12-11"}
 {"full_name": "Nikita Nesterenko", "kind": "roster", "player_id": 8481754, "team": "ANA", "updated_at": "2026-12-11"}
 {"full_name": "Tye Kartye", "kind": "roster", "player_id": 8481789, "team": "NYR", "updated_at": "2026-12-11"}
@@ -1025,7 +1025,7 @@
 {"full_name": "Zach Benson", "kind": "roster", "player_id": 8484145, "team": "BUF", "updated_at": "2026-12-11"}
 {"full_name": "Tristan Bertucci", "kind": "prospect", "player_id": 8484146, "team": "DAL", "updated_at": "2026-12-11"}
 {"full_name": "Carson Bjarnason", "kind": "prospect", "player_id": 8484147, "team": "PHI", "updated_at": "2026-12-11"}
-{"full_name": "Oliver Bonk", "kind": "roster", "player_id": 8484148, "team": "PHI", "updated_at": "2026-12-11"}
+{"full_name": "Oliver Bonk", "kind": "prospect", "player_id": 8484148, "team": "PHI", "updated_at": "2026-12-11"}
 {"full_name": "Gavin Brindley", "kind": "roster", "player_id": 8484149, "team": "COL", "updated_at": "2026-11-29"}
 {"full_name": "Quinton Burns", "kind": "prospect", "player_id": 8484151, "team": "STL", "updated_at": "2026-12-11"}
 {"full_name": "Luca Cagnoni", "kind": "roster", "player_id": 8484152, "team": "SJS", "updated_at": "2026-12-11"}
