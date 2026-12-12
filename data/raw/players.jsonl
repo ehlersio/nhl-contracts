@@ -811,7 +811,7 @@
 {"full_name": "Aleksi Heimosalmi", "kind": "prospect", "player_id": 8482860, "team": "CAR", "updated_at": "2026-12-12"}
 {"full_name": "Vincent Iorio", "kind": "prospect", "player_id": 8482861, "team": "NYR", "updated_at": "2026-12-12"}
 {"full_name": "Caedan Bankier", "kind": "prospect", "player_id": 8482863, "team": "MIN", "updated_at": "2026-12-12"}
-{"full_name": "Ville Ottavainen", "kind": "roster", "player_id": 8482866, "team": "SEA", "updated_at": "2026-12-12"}
+{"full_name": "Ville Ottavainen", "kind": "prospect", "player_id": 8482866, "team": "SEA", "updated_at": "2026-12-12"}
 {"full_name": "Jakub Malek", "kind": "prospect", "player_id": 8482867, "team": "NJD", "updated_at": "2026-12-12"}
 {"full_name": "Philip Svedeback", "kind": "prospect", "player_id": 8482870, "team": "BOS", "updated_at": "2026-12-12"}
 {"full_name": "Topias Vilen", "kind": "prospect", "player_id": 8482873, "team": "NJD", "updated_at": "2026-12-12"}
@@ -938,7 +938,7 @@
 {"full_name": "Isaac Poulter", "kind": "prospect", "player_id": 8483659, "team": "WPG", "updated_at": "2026-12-12"}
 {"full_name": "Mattias Havelid", "kind": "prospect", "player_id": 8483666, "team": "SJS", "updated_at": "2026-12-12"}
 {"full_name": "Dmitri Buchelnikov", "kind": "prospect", "player_id": 8483667, "team": "STL", "updated_at": "2026-12-12"}
-{"full_name": "Nikke Kokko", "kind": "roster", "player_id": 8483668, "team": "SEA", "updated_at": "2026-12-12"}
+{"full_name": "Nikke Kokko", "kind": "prospect", "player_id": 8483668, "team": "SEA", "updated_at": "2026-12-12"}
 {"full_name": "Adam Sykora", "kind": "roster", "player_id": 8483669, "team": "NYR", "updated_at": "2026-12-12"}
 {"full_name": "Filip Nordberg", "kind": "prospect", "player_id": 8483670, "team": "OTT", "updated_at": "2026-12-12"}
 {"full_name": "Garrett Brown", "kind": "prospect", "player_id": 8483672, "team": "WPG", "updated_at": "2026-12-12"}
