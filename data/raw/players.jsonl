@@ -613,6 +613,7 @@
 {"full_name": "McKade Webster", "kind": "prospect", "player_id": 8481691, "team": "TBL", "updated_at": "2026-12-13"}
 {"full_name": "Dustin Wolf", "kind": "roster", "player_id": 8481692, "team": "CGY", "updated_at": "2026-12-13"}
 {"full_name": "Juuso Parssinen", "kind": "prospect", "player_id": 8481704, "team": "NYR", "updated_at": "2026-12-13"}
+{"full_name": "Erik Portillo", "kind": "roster", "player_id": 8481707, "team": "PHI", "updated_at": "2026-12-13"}
 {"full_name": "Zac Jones", "kind": "roster", "player_id": 8481708, "team": "UTA", "updated_at": "2026-12-13"}
 {"full_name": "Matias Maccelli", "kind": "roster", "player_id": 8481711, "team": "NYI", "updated_at": "2026-12-13"}
 {"full_name": "Dmitri Voronkov", "kind": "roster", "player_id": 8481716, "team": "CBJ", "updated_at": "2026-12-13"}
@@ -797,7 +798,7 @@
 {"full_name": "Oliver Kapanen", "kind": "roster", "player_id": 8482775, "team": "MTL", "updated_at": "2026-12-13"}
 {"full_name": "Andrei Buyalsky", "kind": "prospect", "player_id": 8482779, "team": "COL", "updated_at": "2026-12-13"}
 {"full_name": "Carson Lambos", "kind": "prospect", "player_id": 8482781, "team": "MIN", "updated_at": "2026-12-13"}
-{"full_name": "Aleksei Kolosov", "kind": "roster", "player_id": 8482783, "team": "PHI", "updated_at": "2026-12-13"}
+{"full_name": "Aleksei Kolosov", "kind": "prospect", "player_id": 8482783, "team": "PHI", "updated_at": "2026-12-13"}
 {"full_name": "Zach Dean", "kind": "prospect", "player_id": 8482784, "team": "STL", "updated_at": "2026-12-13"}
 {"full_name": "Justin Robidas", "kind": "prospect", "player_id": 8482785, "team": "CAR", "updated_at": "2026-12-13"}
 {"full_name": "Nikita Chibrikov", "kind": "prospect", "player_id": 8482787, "team": "WPG", "updated_at": "2026-12-13"}
@@ -1027,7 +1028,7 @@
 {"full_name": "Zach Benson", "kind": "roster", "player_id": 8484145, "team": "BUF", "updated_at": "2026-12-13"}
 {"full_name": "Tristan Bertucci", "kind": "prospect", "player_id": 8484146, "team": "DAL", "updated_at": "2026-12-13"}
 {"full_name": "Carson Bjarnason", "kind": "prospect", "player_id": 8484147, "team": "PHI", "updated_at": "2026-12-13"}
-{"full_name": "Oliver Bonk", "kind": "prospect", "player_id": 8484148, "team": "PHI", "updated_at": "2026-12-13"}
+{"full_name": "Oliver Bonk", "kind": "roster", "player_id": 8484148, "team": "PHI", "updated_at": "2026-12-13"}
 {"full_name": "Gavin Brindley", "kind": "roster", "player_id": 8484149, "team": "COL", "updated_at": "2026-11-29"}
 {"full_name": "Quinton Burns", "kind": "prospect", "player_id": 8484151, "team": "STL", "updated_at": "2026-12-13"}
 {"full_name": "Luca Cagnoni", "kind": "roster", "player_id": 8484152, "team": "SJS", "updated_at": "2026-12-13"}
@@ -1178,7 +1179,7 @@
 {"full_name": "Matt Copponi", "kind": "prospect", "player_id": 8484491, "team": "EDM", "updated_at": "2026-12-13"}
 {"full_name": "Egor Velmakin", "kind": "prospect", "player_id": 8484493, "team": "CAR", "updated_at": "2026-12-13"}
 {"full_name": "Aiden Fink", "kind": "prospect", "player_id": 8484494, "team": "NSH", "updated_at": "2026-12-13"}
-{"full_name": "Maros Jedlicka", "kind": "roster", "player_id": 8484497, "team": "COL", "updated_at": "2026-12-13"}
+{"full_name": "Maros Jedlicka", "kind": "prospect", "player_id": 8484497, "team": "COL", "updated_at": "2026-12-13"}
 {"full_name": "Connor Punnett", "kind": "prospect", "player_id": 8484523, "team": "DAL", "updated_at": "2026-12-13"}
 {"full_name": "Finn Harding", "kind": "prospect", "player_id": 8484525, "team": "PIT", "updated_at": "2026-12-13"}
 {"full_name": "Tyler Thorpe", "kind": "prospect", "player_id": 8484533, "team": "MTL", "updated_at": "2026-12-13"}
