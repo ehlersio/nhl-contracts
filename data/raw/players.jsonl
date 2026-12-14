@@ -865,7 +865,7 @@
 {"full_name": "Luca Del Bel Belluz", "kind": "roster", "player_id": 8483432, "team": "CBJ", "updated_at": "2026-12-14"}
 {"full_name": "Jack Devine", "kind": "prospect", "player_id": 8483433, "team": "FLA", "updated_at": "2026-12-14"}
 {"full_name": "Kirill Dolzhenkov", "kind": "prospect", "player_id": 8483434, "team": "CBJ", "updated_at": "2026-12-14"}
-{"full_name": "Jorian Donovan", "kind": "prospect", "player_id": 8483435, "team": "OTT", "updated_at": "2026-12-14"}
+{"full_name": "Jorian Donovan", "kind": "roster", "player_id": 8483435, "team": "OTT", "updated_at": "2026-12-14"}
 {"full_name": "Artem Duda", "kind": "roster", "player_id": 8483436, "team": "UTA", "updated_at": "2026-12-10"}
 {"full_name": "Josh Filmon", "kind": "prospect", "player_id": 8483439, "team": "NJD", "updated_at": "2026-12-14"}
 {"full_name": "Quinn Finley", "kind": "roster", "player_id": 8483441, "team": "NYI", "updated_at": "2026-12-14"}
@@ -1186,7 +1186,7 @@
 {"full_name": "Djibril Toure", "kind": "prospect", "player_id": 8484534, "team": "OTT", "updated_at": "2026-12-14"}
 {"full_name": "Julius Sumpf", "kind": "prospect", "player_id": 8484549, "team": "CHI", "updated_at": "2026-12-14"}
 {"full_name": "Matyas Melovsky", "kind": "prospect", "player_id": 8484616, "team": "NJD", "updated_at": "2026-12-14"}
-{"full_name": "Carter Yakemchuk", "kind": "roster", "player_id": 8484759, "team": "OTT", "updated_at": "2026-12-10"}
+{"full_name": "Carter Yakemchuk", "kind": "roster", "player_id": 8484759, "team": "OTT", "updated_at": "2026-12-14"}
 {"full_name": "Nathan Villeneuve", "kind": "prospect", "player_id": 8484760, "team": "SEA", "updated_at": "2026-12-14"}
 {"full_name": "Marek Vanacker", "kind": "prospect", "player_id": 8484761, "team": "CHI", "updated_at": "2026-12-14"}
 {"full_name": "Beckett Sennecke", "kind": "roster", "player_id": 8484762, "team": "ANA", "updated_at": "2026-12-14"}
