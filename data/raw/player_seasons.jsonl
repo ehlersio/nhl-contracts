@@ -23299,6 +23299,7 @@
 {"birth_date": "2003-09-05", "full_name": "Charles Alexis Legault", "key": "8484428|2026-27|CAR", "player_id": 8484428, "position": "D", "season": "2026-27", "team": "CAR", "updated_at": "2026-11-16"}
 {"birth_date": "2005-06-27", "full_name": "Emmitt Finnie", "key": "8484471|2025-26|DET", "player_id": 8484471, "position": "C", "season": "2025-26", "team": "DET", "updated_at": "2026-11-16"}
 {"birth_date": "2005-06-27", "full_name": "Emmitt Finnie", "key": "8484471|2026-27|DET", "player_id": 8484471, "position": "C", "season": "2026-27", "team": "DET", "updated_at": "2026-11-16"}
+{"birth_date": null, "full_name": "Maros Jedlicka", "key": "8484497|2026-27|COL", "player_id": 8484497, "position": "C", "season": "2026-27", "team": "COL", "updated_at": "2026-12-15"}
 {"birth_date": "2002-03-22", "full_name": "Josh Samanski", "key": "8484509|2025-26|EDM", "player_id": 8484509, "position": "C", "season": "2025-26", "team": "EDM", "updated_at": "2026-11-16"}
 {"birth_date": "2002-03-22", "full_name": "Josh Samanski", "key": "8484509|2026-27|EDM", "player_id": 8484509, "position": "C", "season": "2026-27", "team": "EDM", "updated_at": "2026-11-16"}
 {"birth_date": "2005-05-02", "full_name": "Connor Clattenburg", "key": "8484529|2025-26|EDM", "player_id": 8484529, "position": "C", "season": "2025-26", "team": "EDM", "updated_at": "2026-11-16"}
