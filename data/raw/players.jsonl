@@ -810,7 +810,7 @@
 {"full_name": "William Trudeau", "kind": "roster", "player_id": 8482806, "team": "NSH", "updated_at": "2026-11-28"}
 {"full_name": "Ethan Del Mastro", "kind": "roster", "player_id": 8482807, "team": "CHI", "updated_at": "2026-12-17"}
 {"full_name": "Jackson Blake", "kind": "roster", "player_id": 8482809, "team": "CAR", "updated_at": "2026-12-17"}
-{"full_name": "Arvid Soderblom", "kind": "roster", "player_id": 8482821, "team": "CHI", "updated_at": "2026-11-09"}
+{"full_name": "Arvid Soderblom", "kind": "prospect", "player_id": 8482821, "team": "NYR", "updated_at": "2026-12-17"}
 {"full_name": "Ryker Evans", "kind": "roster", "player_id": 8482858, "team": "SEA", "updated_at": "2026-12-17"}
 {"full_name": "Zack Ostapchuk", "kind": "roster", "player_id": 8482859, "team": "SJS", "updated_at": "2026-12-17"}
 {"full_name": "Aleksi Heimosalmi", "kind": "prospect", "player_id": 8482860, "team": "CAR", "updated_at": "2026-12-17"}
