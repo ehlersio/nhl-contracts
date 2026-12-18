@@ -441,6 +441,7 @@
 {"full_name": "Jason Robertson", "kind": "roster", "player_id": 8480027, "team": "DAL", "updated_at": "2026-12-18"}
 {"full_name": "Morgan Frost", "kind": "roster", "player_id": 8480028, "team": "CGY", "updated_at": "2026-12-18"}
 {"full_name": "Alex Formenton", "kind": "roster", "player_id": 8480029, "team": "EDM", "updated_at": "2026-12-18"}
+{"full_name": "Henri Jokiharju", "kind": "roster", "player_id": 8480035, "team": "BOS", "updated_at": "2026-12-18"}
 {"full_name": "Miro Heiskanen", "kind": "roster", "player_id": 8480036, "team": "DAL", "updated_at": "2026-12-18"}
 {"full_name": "Martin Necas", "kind": "roster", "player_id": 8480039, "team": "COL", "updated_at": "2026-12-18"}
 {"full_name": "Timothy Liljegren", "kind": "roster", "player_id": 8480043, "team": "WSH", "updated_at": "2026-12-18"}
@@ -1045,7 +1046,7 @@
 {"full_name": "Lukas Dragicevic", "kind": "prospect", "player_id": 8484162, "team": "SEA", "updated_at": "2026-12-18"}
 {"full_name": "Dalibor Dvorsky", "kind": "prospect", "player_id": 8484164, "team": "STL", "updated_at": "2026-12-18"}
 {"full_name": "Adam Fantilli", "kind": "roster", "player_id": 8484166, "team": "CBJ", "updated_at": "2026-12-18"}
-{"full_name": "Oscar Fisker Molgaard", "kind": "roster", "player_id": 8484168, "team": "SEA", "updated_at": "2026-12-18"}
+{"full_name": "Oscar Fisker Molgaard", "kind": "prospect", "player_id": 8484168, "team": "SEA", "updated_at": "2026-12-18"}
 {"full_name": "Drew Fortescue", "kind": "prospect", "player_id": 8484169, "team": "NYR", "updated_at": "2026-12-18"}
 {"full_name": "Jacob Fowler", "kind": "roster", "player_id": 8484170, "team": "MTL", "updated_at": "2026-12-18"}
 {"full_name": "Adam Gajan", "kind": "prospect", "player_id": 8484171, "team": "CHI", "updated_at": "2026-12-18"}
@@ -1242,6 +1243,7 @@
 {"full_name": "Alfons Freij", "kind": "prospect", "player_id": 8484854, "team": "WPG", "updated_at": "2026-12-18"}
 {"full_name": "Tomas Galvas", "kind": "prospect", "player_id": 8484855, "team": "PIT", "updated_at": "2026-12-18"}
 {"full_name": "Teddy Stiga", "kind": "prospect", "player_id": 8484856, "team": "NSH", "updated_at": "2026-12-18"}
+{"full_name": "Carter George", "kind": "roster", "player_id": 8484857, "team": "LAK", "updated_at": "2026-12-18"}
 {"full_name": "Anthony (AJ) Spellacy", "kind": "prospect", "player_id": 8484858, "team": "CHI", "updated_at": "2026-12-18"}
 {"full_name": "Stian Solberg", "kind": "roster", "player_id": 8484859, "team": "ANA", "updated_at": "2026-12-18"}
 {"full_name": "Matvei Gridin", "kind": "roster", "player_id": 8484860, "team": "CGY", "updated_at": "2026-12-18"}
