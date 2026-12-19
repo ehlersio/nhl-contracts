@@ -592,7 +592,7 @@
 {"full_name": "Thomas Harley", "kind": "roster", "player_id": 8481581, "team": "DAL", "updated_at": "2026-12-19"}
 {"full_name": "Nick Robertson", "kind": "roster", "player_id": 8481582, "team": "PIT", "updated_at": "2026-12-19"}
 {"full_name": "Matvey Guskov", "kind": "prospect", "player_id": 8481586, "team": "MIN", "updated_at": "2026-12-19"}
-{"full_name": "Jakob Pelletier", "kind": "roster", "player_id": 8481592, "team": "TBL", "updated_at": "2026-12-16"}
+{"full_name": "Jakob Pelletier", "kind": "roster", "player_id": 8481592, "team": "TBL", "updated_at": "2026-12-19"}
 {"full_name": "Jayden Struble", "kind": "roster", "player_id": 8481593, "team": "NSH", "updated_at": "2026-12-19"}
 {"full_name": "Shane Pinto", "kind": "roster", "player_id": 8481596, "team": "OTT", "updated_at": "2026-12-19"}
 {"full_name": "Hugo Alnefelt", "kind": "prospect", "player_id": 8481597, "team": "TBL", "updated_at": "2026-12-19"}
@@ -1119,7 +1119,7 @@
 {"full_name": "Jiri Felcman", "kind": "prospect", "player_id": 8484400, "team": "CHI", "updated_at": "2026-12-19"}
 {"full_name": "Christopher Pelosi", "kind": "prospect", "player_id": 8484401, "team": "BOS", "updated_at": "2026-12-19"}
 {"full_name": "Alexander Rykov", "kind": "prospect", "player_id": 8484402, "team": "CAR", "updated_at": "2026-12-19"}
-{"full_name": "Florian Xhekaj", "kind": "roster", "player_id": 8484403, "team": "MTL", "updated_at": "2026-12-19"}
+{"full_name": "Florian Xhekaj", "kind": "prospect", "player_id": 8484403, "team": "MTL", "updated_at": "2026-12-19"}
 {"full_name": "Patrick Thomas", "kind": "prospect", "player_id": 8484404, "team": "WSH", "updated_at": "2026-12-19"}
 {"full_name": "Cam Squires", "kind": "prospect", "player_id": 8484405, "team": "NJD", "updated_at": "2026-12-19"}
 {"full_name": "Ty Mueller", "kind": "roster", "player_id": 8484406, "team": "VAN", "updated_at": "2026-12-19"}
