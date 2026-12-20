@@ -552,7 +552,7 @@
 {"full_name": "Brayden Pachal", "kind": "roster", "player_id": 8481167, "team": "CGY", "updated_at": "2026-12-20"}
 {"full_name": "Logan O'Connor", "kind": "roster", "player_id": 8481186, "team": "COL", "updated_at": "2026-12-20"}
 {"full_name": "Jonathan Aspirot", "kind": "roster", "player_id": 8481219, "team": "BOS", "updated_at": "2026-12-20"}
-{"full_name": "Kyle MacLean", "kind": "roster", "player_id": 8481237, "team": "NYI", "updated_at": "2026-11-14"}
+{"full_name": "Kyle MacLean", "kind": "roster", "player_id": 8481237, "team": "NYI", "updated_at": "2026-12-20"}
 {"full_name": "Nico Sturm", "kind": "roster", "player_id": 8481477, "team": "MIN", "updated_at": "2026-12-20"}
 {"full_name": "Blake Lizotte", "kind": "roster", "player_id": 8481481, "team": "PIT", "updated_at": "2026-12-20"}
 {"full_name": "Brett Leason", "kind": "roster", "player_id": 8481517, "team": "SJS", "updated_at": "2026-11-26"}
@@ -959,7 +959,7 @@
 {"full_name": "Tomas Hamara", "kind": "prospect", "player_id": 8483683, "team": "OTT", "updated_at": "2026-12-09"}
 {"full_name": "Tyson Jugnauth", "kind": "prospect", "player_id": 8483684, "team": "SEA", "updated_at": "2026-12-20"}
 {"full_name": "Aidan Thompson", "kind": "prospect", "player_id": 8483685, "team": "NYR", "updated_at": "2026-12-20"}
-{"full_name": "Adam Engstrom", "kind": "roster", "player_id": 8483686, "team": "MTL", "updated_at": "2026-12-20"}
+{"full_name": "Adam Engstrom", "kind": "prospect", "player_id": 8483686, "team": "MTL", "updated_at": "2026-12-20"}
 {"full_name": "Marek Alscher", "kind": "prospect", "player_id": 8483687, "team": "FLA", "updated_at": "2026-12-20"}
 {"full_name": "Jordan Dumais", "kind": "prospect", "player_id": 8483688, "team": "CBJ", "updated_at": "2026-12-20"}
 {"full_name": "Daniil Orlov", "kind": "prospect", "player_id": 8483689, "team": "NJD", "updated_at": "2026-12-20"}
@@ -1053,7 +1053,7 @@
 {"full_name": "Ethan Gauthier", "kind": "prospect", "player_id": 8484173, "team": "TBL", "updated_at": "2026-12-20"}
 {"full_name": "Andrew Gibson", "kind": "prospect", "player_id": 8484174, "team": "NSH", "updated_at": "2026-12-20"}
 {"full_name": "Kasper Halttunen", "kind": "prospect", "player_id": 8484176, "team": "OTT", "updated_at": "2026-12-20"}
-{"full_name": "Lenni Hameenaho", "kind": "roster", "player_id": 8484177, "team": "NJD", "updated_at": "2026-12-20"}
+{"full_name": "Lenni Hameenaho", "kind": "prospect", "player_id": 8484177, "team": "NJD", "updated_at": "2026-12-20"}
 {"full_name": "Riley Heidt", "kind": "prospect", "player_id": 8484178, "team": "MIN", "updated_at": "2026-12-20"}
 {"full_name": "Beckett Hendrickson", "kind": "prospect", "player_id": 8484179, "team": "BOS", "updated_at": "2026-12-20"}
 {"full_name": "Samuel Honzek", "kind": "roster", "player_id": 8484180, "team": "CGY", "updated_at": "2026-11-13"}
@@ -1095,7 +1095,7 @@
 {"full_name": "Anton Wahlberg", "kind": "roster", "player_id": 8484238, "team": "ANA", "updated_at": "2026-12-20"}
 {"full_name": "Tom Willander", "kind": "roster", "player_id": 8484240, "team": "VAN", "updated_at": "2026-12-20"}
 {"full_name": "Matthew Wood", "kind": "roster", "player_id": 8484241, "team": "SEA", "updated_at": "2026-12-20"}
-{"full_name": "Brayden Yager", "kind": "roster", "player_id": 8484242, "team": "WPG", "updated_at": "2026-12-20"}
+{"full_name": "Brayden Yager", "kind": "prospect", "player_id": 8484242, "team": "WPG", "updated_at": "2026-12-20"}
 {"full_name": "Sam Malinski", "kind": "roster", "player_id": 8484258, "team": "COL", "updated_at": "2026-12-20"}
 {"full_name": "Travis Mitchell", "kind": "roster", "player_id": 8484262, "team": "ANA", "updated_at": "2026-12-07"}
 {"full_name": "Nikita Tolopilo", "kind": "roster", "player_id": 8484268, "team": "VAN", "updated_at": "2026-11-23"}
