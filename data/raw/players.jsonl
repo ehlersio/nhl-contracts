@@ -516,7 +516,7 @@
 {"full_name": "Curtis Douglas", "kind": "roster", "player_id": 8480876, "team": "SEA", "updated_at": "2026-12-21"}
 {"full_name": "Nils Lundkvist", "kind": "roster", "player_id": 8480878, "team": "DAL", "updated_at": "2026-12-21"}
 {"full_name": "Jacob Bernard-Docker", "kind": "roster", "player_id": 8480879, "team": "DET", "updated_at": "2026-11-28"}
-{"full_name": "Jordan Harris", "kind": "roster", "player_id": 8480887, "team": "BOS", "updated_at": "2026-12-20"}
+{"full_name": "Jordan Harris", "kind": "roster", "player_id": 8480887, "team": "BOS", "updated_at": "2026-12-21"}
 {"full_name": "Michael Kesselring", "kind": "roster", "player_id": 8480891, "team": "SJS", "updated_at": "2026-12-21"}
 {"full_name": "Kirill Marchenko", "kind": "roster", "player_id": 8480893, "team": "TOR", "updated_at": "2026-12-21"}
 {"full_name": "Kevin Lankinen", "kind": "roster", "player_id": 8480947, "team": "VAN", "updated_at": "2026-12-21"}
@@ -870,7 +870,7 @@
 {"full_name": "Luca Del Bel Belluz", "kind": "roster", "player_id": 8483432, "team": "CBJ", "updated_at": "2026-12-21"}
 {"full_name": "Jack Devine", "kind": "prospect", "player_id": 8483433, "team": "FLA", "updated_at": "2026-12-21"}
 {"full_name": "Kirill Dolzhenkov", "kind": "prospect", "player_id": 8483434, "team": "CBJ", "updated_at": "2026-12-21"}
-{"full_name": "Jorian Donovan", "kind": "roster", "player_id": 8483435, "team": "OTT", "updated_at": "2026-12-21"}
+{"full_name": "Jorian Donovan", "kind": "prospect", "player_id": 8483435, "team": "OTT", "updated_at": "2026-12-21"}
 {"full_name": "Artem Duda", "kind": "roster", "player_id": 8483436, "team": "UTA", "updated_at": "2026-12-10"}
 {"full_name": "Josh Filmon", "kind": "prospect", "player_id": 8483439, "team": "NJD", "updated_at": "2026-12-21"}
 {"full_name": "Quinn Finley", "kind": "roster", "player_id": 8483441, "team": "NYI", "updated_at": "2026-12-21"}
@@ -943,7 +943,7 @@
 {"full_name": "Ben Meyers", "kind": "roster", "player_id": 8483570, "team": "SEA", "updated_at": "2026-12-21"}
 {"full_name": "Ethen Frank", "kind": "roster", "player_id": 8483573, "team": "WSH", "updated_at": "2026-12-21"}
 {"full_name": "Adam Klapka", "kind": "roster", "player_id": 8483609, "team": "CGY", "updated_at": "2026-12-21"}
-{"full_name": "Isaac Poulter", "kind": "roster", "player_id": 8483659, "team": "WPG", "updated_at": "2026-12-21"}
+{"full_name": "Isaac Poulter", "kind": "prospect", "player_id": 8483659, "team": "WPG", "updated_at": "2026-12-21"}
 {"full_name": "Mattias Havelid", "kind": "prospect", "player_id": 8483666, "team": "SJS", "updated_at": "2026-12-21"}
 {"full_name": "Dmitri Buchelnikov", "kind": "prospect", "player_id": 8483667, "team": "STL", "updated_at": "2026-12-21"}
 {"full_name": "Nikke Kokko", "kind": "prospect", "player_id": 8483668, "team": "SEA", "updated_at": "2026-12-21"}
@@ -978,7 +978,7 @@
 {"full_name": "Arseni Koromyslov", "kind": "prospect", "player_id": 8483705, "team": "STL", "updated_at": "2026-12-11"}
 {"full_name": "Ben Strinden", "kind": "prospect", "player_id": 8483707, "team": "NSH", "updated_at": "2026-12-21"}
 {"full_name": "Dennis Hildeby", "kind": "roster", "player_id": 8483710, "team": "TBL", "updated_at": "2026-12-21"}
-{"full_name": "Domenic DiVincentiis", "kind": "prospect", "player_id": 8483711, "team": "WPG", "updated_at": "2026-12-21"}
+{"full_name": "Domenic DiVincentiis", "kind": "roster", "player_id": 8483711, "team": "WPG", "updated_at": "2026-12-21"}
 {"full_name": "Ludvig Jansson", "kind": "prospect", "player_id": 8483712, "team": "FLA", "updated_at": "2026-12-21"}
 {"full_name": "Alexander Pelevin", "kind": "prospect", "player_id": 8483713, "team": "CAR", "updated_at": "2026-12-21"}
 {"full_name": "James Fisher", "kind": "prospect", "player_id": 8483715, "team": "CBJ", "updated_at": "2026-12-21"}
