@@ -819,7 +819,7 @@
 {"full_name": "Aleksi Heimosalmi", "kind": "prospect", "player_id": 8482860, "team": "CAR", "updated_at": "2026-12-22"}
 {"full_name": "Vincent Iorio", "kind": "prospect", "player_id": 8482861, "team": "NYR", "updated_at": "2026-12-16"}
 {"full_name": "Caedan Bankier", "kind": "prospect", "player_id": 8482863, "team": "MIN", "updated_at": "2026-12-22"}
-{"full_name": "Ville Ottavainen", "kind": "prospect", "player_id": 8482866, "team": "SEA", "updated_at": "2026-12-22"}
+{"full_name": "Ville Ottavainen", "kind": "roster", "player_id": 8482866, "team": "SEA", "updated_at": "2026-12-22"}
 {"full_name": "Jakub Malek", "kind": "prospect", "player_id": 8482867, "team": "NJD", "updated_at": "2026-12-22"}
 {"full_name": "Philip Svedeback", "kind": "prospect", "player_id": 8482870, "team": "BOS", "updated_at": "2026-12-22"}
 {"full_name": "Topias Vilen", "kind": "prospect", "player_id": 8482873, "team": "NJD", "updated_at": "2026-12-22"}
