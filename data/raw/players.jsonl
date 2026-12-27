@@ -250,7 +250,7 @@
 {"full_name": "Brandon Montour", "kind": "roster", "player_id": 8477986, "team": "SEA", "updated_at": "2026-12-27"}
 {"full_name": "Ryan Donato", "kind": "roster", "player_id": 8477987, "team": "CHI", "updated_at": "2026-12-27"}
 {"full_name": "Christian Dvorak", "kind": "roster", "player_id": 8477989, "team": "PHI", "updated_at": "2026-12-27"}
-{"full_name": "Brandon Halverson", "kind": "prospect", "player_id": 8477990, "team": "DAL", "updated_at": "2026-12-27"}
+{"full_name": "Brandon Halverson", "kind": "roster", "player_id": 8477990, "team": "DAL", "updated_at": "2026-12-27"}
 {"full_name": "Jonas Johansson", "kind": "roster", "player_id": 8477992, "team": "OTT", "updated_at": "2026-11-08"}
 {"full_name": "Warren Foegele", "kind": "roster", "player_id": 8477998, "team": "OTT", "updated_at": "2026-12-27"}
 {"full_name": "Ilya Sorokin", "kind": "roster", "player_id": 8478009, "team": "NYI", "updated_at": "2026-12-27"}
@@ -481,6 +481,7 @@
 {"full_name": "Mark Kastelic", "kind": "roster", "player_id": 8480355, "team": "BOS", "updated_at": "2026-12-27"}
 {"full_name": "Charle-Edouard D'Astous", "kind": "roster", "player_id": 8480426, "team": "TBL", "updated_at": "2026-12-27"}
 {"full_name": "Sean Durzi", "kind": "roster", "player_id": 8480434, "team": "NYR", "updated_at": "2026-12-27"}
+{"full_name": "Trey Fix-Wolansky", "kind": "roster", "player_id": 8480441, "team": "VAN", "updated_at": "2026-12-27"}
 {"full_name": "Parker Kelly", "kind": "roster", "player_id": 8480448, "team": "COL", "updated_at": "2026-12-27"}
 {"full_name": "Pius Suter", "kind": "roster", "player_id": 8480459, "team": "STL", "updated_at": "2026-12-27"}
 {"full_name": "Zach Whitecloud", "kind": "roster", "player_id": 8480727, "team": "CGY", "updated_at": "2026-12-27"}
