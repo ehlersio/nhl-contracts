@@ -837,7 +837,7 @@
 {"full_name": "Kirill Gerasimyuk", "kind": "prospect", "player_id": 8482914, "team": "FLA", "updated_at": "2026-12-28"}
 {"full_name": "Nikita Guslistov", "kind": "prospect", "player_id": 8482917, "team": "CAR", "updated_at": "2026-12-28"}
 {"full_name": "Justin Ertel", "kind": "prospect", "player_id": 8482919, "team": "DAL", "updated_at": "2026-12-28"}
-{"full_name": "Kirill Kirsanov", "kind": "roster", "player_id": 8482922, "team": "LAK", "updated_at": "2026-12-02"}
+{"full_name": "Kirill Kirsanov", "kind": "roster", "player_id": 8482922, "team": "LAK", "updated_at": "2026-12-28"}
 {"full_name": "Taige Harding", "kind": "prospect", "player_id": 8482923, "team": "CHI", "updated_at": "2026-12-28"}
 {"full_name": "Brody Lamb", "kind": "prospect", "player_id": 8482928, "team": "NYR", "updated_at": "2026-12-28"}
 {"full_name": "Emil Lilleberg", "kind": "roster", "player_id": 8482929, "team": "TBL", "updated_at": "2026-12-28"}
@@ -950,7 +950,7 @@
 {"full_name": "Mattias Havelid", "kind": "prospect", "player_id": 8483666, "team": "SJS", "updated_at": "2026-12-28"}
 {"full_name": "Dmitri Buchelnikov", "kind": "prospect", "player_id": 8483667, "team": "STL", "updated_at": "2026-12-28"}
 {"full_name": "Nikke Kokko", "kind": "prospect", "player_id": 8483668, "team": "SEA", "updated_at": "2026-12-28"}
-{"full_name": "Adam Sykora", "kind": "roster", "player_id": 8483669, "team": "NYR", "updated_at": "2026-12-28"}
+{"full_name": "Adam Sykora", "kind": "prospect", "player_id": 8483669, "team": "NYR", "updated_at": "2026-12-28"}
 {"full_name": "Filip Nordberg", "kind": "prospect", "player_id": 8483670, "team": "OTT", "updated_at": "2026-12-28"}
 {"full_name": "Garrett Brown", "kind": "prospect", "player_id": 8483672, "team": "WPG", "updated_at": "2026-12-28"}
 {"full_name": "Oskar Pettersson", "kind": "prospect", "player_id": 8483673, "team": "OTT", "updated_at": "2026-12-28"}
