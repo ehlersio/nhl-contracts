@@ -597,7 +597,7 @@
 {"full_name": "Thomas Harley", "kind": "roster", "player_id": 8481581, "team": "DAL", "updated_at": "2026-12-29"}
 {"full_name": "Nick Robertson", "kind": "roster", "player_id": 8481582, "team": "PIT", "updated_at": "2026-12-29"}
 {"full_name": "Matvey Guskov", "kind": "prospect", "player_id": 8481586, "team": "MIN", "updated_at": "2026-12-29"}
-{"full_name": "Jakob Pelletier", "kind": "roster", "player_id": 8481592, "team": "TBL", "updated_at": "2026-12-22"}
+{"full_name": "Jakob Pelletier", "kind": "roster", "player_id": 8481592, "team": "TBL", "updated_at": "2026-12-29"}
 {"full_name": "Jayden Struble", "kind": "roster", "player_id": 8481593, "team": "NSH", "updated_at": "2026-12-29"}
 {"full_name": "Shane Pinto", "kind": "roster", "player_id": 8481596, "team": "OTT", "updated_at": "2026-12-29"}
 {"full_name": "Hugo Alnefelt", "kind": "prospect", "player_id": 8481597, "team": "TBL", "updated_at": "2026-12-29"}
@@ -627,7 +627,7 @@
 {"full_name": "Dmitri Voronkov", "kind": "roster", "player_id": 8481716, "team": "CBJ", "updated_at": "2026-12-29"}
 {"full_name": "Semyon Chystyakov", "kind": "prospect", "player_id": 8481718, "team": "NSH", "updated_at": "2026-12-29"}
 {"full_name": "Max Crozier", "kind": "roster", "player_id": 8481719, "team": "TBL", "updated_at": "2026-12-29"}
-{"full_name": "Nick Abruzzese", "kind": "roster", "player_id": 8481720, "team": "TBL", "updated_at": "2026-12-16"}
+{"full_name": "Nick Abruzzese", "kind": "roster", "player_id": 8481720, "team": "TBL", "updated_at": "2026-12-29"}
 {"full_name": "Arseny Gritsyuk", "kind": "roster", "player_id": 8481721, "team": "NJD", "updated_at": "2026-12-29"}
 {"full_name": "Elmer Soderblom", "kind": "roster", "player_id": 8481725, "team": "PIT", "updated_at": "2026-12-29"}
 {"full_name": "Adam Edstrom", "kind": "roster", "player_id": 8481726, "team": "NSH", "updated_at": "2026-12-29"}
@@ -973,7 +973,7 @@
 {"full_name": "Dyllan Gill", "kind": "prospect", "player_id": 8483692, "team": "TBL", "updated_at": "2026-12-29"}
 {"full_name": "Joel Maatta", "kind": "prospect", "player_id": 8483693, "team": "EDM", "updated_at": "2026-12-29"}
 {"full_name": "Amadeus Lombardi", "kind": "roster", "player_id": 8483695, "team": "NJD", "updated_at": "2026-12-29"}
-{"full_name": "Cole O'Hara", "kind": "prospect", "player_id": 8483696, "team": "NSH", "updated_at": "2026-12-29"}
+{"full_name": "Cole O'Hara", "kind": "roster", "player_id": 8483696, "team": "NSH", "updated_at": "2026-12-29"}
 {"full_name": "Cade Littler", "kind": "prospect", "player_id": 8483698, "team": "CGY", "updated_at": "2026-12-29"}
 {"full_name": "Cole Spicer", "kind": "prospect", "player_id": 8483701, "team": "BOS", "updated_at": "2026-12-29"}
 {"full_name": "Reese Laubach", "kind": "prospect", "player_id": 8483702, "team": "SJS", "updated_at": "2026-12-29"}
