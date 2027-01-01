@@ -179,6 +179,7 @@
 {"full_name": "Connor Clifton", "kind": "roster", "player_id": 8477365, "team": "BOS", "updated_at": "2027-01-01"}
 {"full_name": "Carson Soucy", "kind": "roster", "player_id": 8477369, "team": "CBJ", "updated_at": "2026-10-29"}
 {"full_name": "Jonny Brodzinski", "kind": "prospect", "player_id": 8477380, "team": "WSH", "updated_at": "2027-01-01"}
+{"full_name": "Joshua Brown", "kind": "roster", "player_id": 8477384, "team": "EDM", "updated_at": "2027-01-01"}
 {"full_name": "Pavel Buchnevich", "kind": "roster", "player_id": 8477402, "team": "STL", "updated_at": "2027-01-01"}
 {"full_name": "Jake Guentzel", "kind": "roster", "player_id": 8477404, "team": "TBL", "updated_at": "2027-01-01"}
 {"full_name": "Mattias Janmark", "kind": "roster", "player_id": 8477406, "team": "EDM", "updated_at": "2027-01-01"}
@@ -1325,7 +1326,7 @@
 {"full_name": "Viliam Kmec", "kind": "roster", "player_id": 8485138, "team": "VGK", "updated_at": "2026-12-31"}
 {"full_name": "Jackson Parsons", "kind": "prospect", "player_id": 8485142, "team": "OTT", "updated_at": "2027-01-01"}
 {"full_name": "Bryce Pickford", "kind": "prospect", "player_id": 8485218, "team": "MTL", "updated_at": "2027-01-01"}
-{"full_name": "Bill Zonnon", "kind": "prospect", "player_id": 8485351, "team": "PIT", "updated_at": "2027-01-01"}
+{"full_name": "Bill Zonnon", "kind": "roster", "player_id": 8485351, "team": "PIT", "updated_at": "2027-01-01"}
 {"full_name": "Kashawn Aitcheson", "kind": "roster", "player_id": 8485352, "team": "NYI", "updated_at": "2026-10-27"}
 {"full_name": "Mason West", "kind": "prospect", "player_id": 8485353, "team": "CHI", "updated_at": "2027-01-01"}
 {"full_name": "Malcolm Spence", "kind": "prospect", "player_id": 8485359, "team": "NYR", "updated_at": "2027-01-01"}
