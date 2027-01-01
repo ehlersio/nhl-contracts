@@ -512,6 +512,7 @@
 {"full_name": "Ty Dellandrea", "kind": "roster", "player_id": 8480848, "team": "SJS", "updated_at": "2027-01-01"}
 {"full_name": "Barrett Hayton", "kind": "roster", "player_id": 8480849, "team": "UTA", "updated_at": "2027-01-01"}
 {"full_name": "Akil Thomas", "kind": "roster", "player_id": 8480851, "team": "VAN", "updated_at": "2027-01-01"}
+{"full_name": "Liam Foudy", "kind": "roster", "player_id": 8480853, "team": "NYI", "updated_at": "2027-01-01"}
 {"full_name": "Jack McBain", "kind": "roster", "player_id": 8480855, "team": "UTA", "updated_at": "2027-01-01"}
 {"full_name": "Kevin Bahl", "kind": "roster", "player_id": 8480860, "team": "CGY", "updated_at": "2027-01-01"}
 {"full_name": "Noah Dobson", "kind": "roster", "player_id": 8480865, "team": "MTL", "updated_at": "2027-01-01"}
@@ -883,7 +884,7 @@
 {"full_name": "Nathan Gaucher", "kind": "prospect", "player_id": 8483444, "team": "ANA", "updated_at": "2027-01-01"}
 {"full_name": "Cutter Gauthier", "kind": "roster", "player_id": 8483445, "team": "ANA", "updated_at": "2027-01-01"}
 {"full_name": "Conor Geekie", "kind": "roster", "player_id": 8483447, "team": "TBL", "updated_at": "2027-01-01"}
-{"full_name": "Isaiah George", "kind": "roster", "player_id": 8483448, "team": "NYI", "updated_at": "2026-11-01"}
+{"full_name": "Isaiah George", "kind": "roster", "player_id": 8483448, "team": "NYI", "updated_at": "2027-01-01"}
 {"full_name": "Ryan Greene", "kind": "roster", "player_id": 8483450, "team": "CHI", "updated_at": "2027-01-01"}
 {"full_name": "Jordan Gustafson", "kind": "prospect", "player_id": 8483451, "team": "VGK", "updated_at": "2027-01-01"}
 {"full_name": "Hunter Haight", "kind": "prospect", "player_id": 8483452, "team": "MIN", "updated_at": "2027-01-01"}
@@ -1324,7 +1325,7 @@
 {"full_name": "Viliam Kmec", "kind": "roster", "player_id": 8485138, "team": "VGK", "updated_at": "2026-12-31"}
 {"full_name": "Jackson Parsons", "kind": "prospect", "player_id": 8485142, "team": "OTT", "updated_at": "2027-01-01"}
 {"full_name": "Bryce Pickford", "kind": "prospect", "player_id": 8485218, "team": "MTL", "updated_at": "2027-01-01"}
-{"full_name": "Bill Zonnon", "kind": "roster", "player_id": 8485351, "team": "PIT", "updated_at": "2027-01-01"}
+{"full_name": "Bill Zonnon", "kind": "prospect", "player_id": 8485351, "team": "PIT", "updated_at": "2027-01-01"}
 {"full_name": "Kashawn Aitcheson", "kind": "roster", "player_id": 8485352, "team": "NYI", "updated_at": "2026-10-27"}
 {"full_name": "Mason West", "kind": "prospect", "player_id": 8485353, "team": "CHI", "updated_at": "2027-01-01"}
 {"full_name": "Malcolm Spence", "kind": "prospect", "player_id": 8485359, "team": "NYR", "updated_at": "2027-01-01"}
